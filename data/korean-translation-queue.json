@@ -1,0 +1,2367 @@
+{
+  "generatedAt": "2026-09-17T16:51:51.946Z",
+  "dryRun": false,
+  "model": "gpt-4o-mini",
+  "jobs": [
+    {
+      "cacheKey": "artworks:103f4020-2a05-4632-8f8f-92b2e07e085b:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "103f4020-2a05-4632-8f8f-92b2e07e085b",
+      "label": "Woman Bathing",
+      "characters": 720,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:11b2dfac-7d86-4938-af29-ac6404e9893e:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "11b2dfac-7d86-4938-af29-ac6404e9893e",
+      "label": "Fishing in Spring, the Pont de Clichy (Asnières)",
+      "characters": 418,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:11b2dfac-7d86-4938-af29-ac6404e9893e:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "11b2dfac-7d86-4938-af29-ac6404e9893e",
+      "label": "Fishing in Spring, the Pont de Clichy (Asnières)",
+      "characters": 721,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:11e6a349-38c6-4ee3-a2a9-376f1611af0d:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "11e6a349-38c6-4ee3-a2a9-376f1611af0d",
+      "label": "The Artist in His Studio",
+      "characters": 440,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:11e6a349-38c6-4ee3-a2a9-376f1611af0d:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "11e6a349-38c6-4ee3-a2a9-376f1611af0d",
+      "label": "The Artist in His Studio",
+      "characters": 785,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:1369c932-454a-490c-88bd-cec6ffee3029:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "1369c932-454a-490c-88bd-cec6ffee3029",
+      "label": "성모 승천",
+      "characters": 380,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:1369c932-454a-490c-88bd-cec6ffee3029:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "1369c932-454a-490c-88bd-cec6ffee3029",
+      "label": "성모 승천",
+      "characters": 1207,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:a1750321-48eb-42d4-aaf5-90b83b39e01a:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "a1750321-48eb-42d4-aaf5-90b83b39e01a",
+      "label": "Vénus de Milo",
+      "characters": 379,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:16be77c4-0e94-4275-a4ee-74aaa337d34f:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "16be77c4-0e94-4275-a4ee-74aaa337d34f",
+      "label": "밀짚더미 (여름의 끝)",
+      "characters": 1176,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:1d7474d5-afbf-47ac-99a7-3222ce4a2bac:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "1d7474d5-afbf-47ac-99a7-3222ce4a2bac",
+      "label": "Water Lily Pond",
+      "characters": 339,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:1d7474d5-afbf-47ac-99a7-3222ce4a2bac:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "1d7474d5-afbf-47ac-99a7-3222ce4a2bac",
+      "label": "Water Lily Pond",
+      "characters": 577,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:36557a4e-24ca-4cc1-816e-24fc5759dce7:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "36557a4e-24ca-4cc1-816e-24fc5759dce7",
+      "label": "Georgia O'Keeffe—Torso",
+      "characters": 165,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:684ddaed-7f55-4897-b226-2f7856537353:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "684ddaed-7f55-4897-b226-2f7856537353",
+      "label": "Victoire de Samothrace",
+      "characters": 1007,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:cf89f2cf-3c8b-4a1b-a9aa-593d282ffc01:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "cf89f2cf-3c8b-4a1b-a9aa-593d282ffc01",
+      "label": "Le radeau de la Méduse",
+      "characters": 876,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:e463524a-3c9a-4db5-9bdc-931fbc24b64b:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "e463524a-3c9a-4db5-9bdc-931fbc24b64b",
+      "label": "The Arnolfini Portrait",
+      "characters": 889,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:a3596dc8-bee3-42b2-8aa4-9d5cb64e2da2:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "a3596dc8-bee3-42b2-8aa4-9d5cb64e2da2",
+      "label": "The Fighting Temeraire",
+      "characters": 868,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:baee4bb3-11ec-4660-8a66-d402e22ffd43:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "baee4bb3-11ec-4660-8a66-d402e22ffd43",
+      "label": "Sunflowers",
+      "characters": 993,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:e82cb7ae-b0a4-4d58-a6d5-0e903592048e:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "e82cb7ae-b0a4-4d58-a6d5-0e903592048e",
+      "label": "The Ambassadors",
+      "characters": 971,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:2e7462d6-28a3-4a5f-8665-8fd43105c998:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "2e7462d6-28a3-4a5f-8665-8fd43105c998",
+      "label": "Venus and Mars",
+      "characters": 912,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:305d3788-9af3-4e13-9363-89df3d31084c:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "305d3788-9af3-4e13-9363-89df3d31084c",
+      "label": "Bathers at Asnières",
+      "characters": 857,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:04ceb8d9-f281-47fb-a3c7-eba05d527be5:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "04ceb8d9-f281-47fb-a3c7-eba05d527be5",
+      "label": "가나가와 앞바다의 큰 파도",
+      "characters": 889,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:9ee12eff-2e9a-42d8-939f-98fb16366b8b:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "9ee12eff-2e9a-42d8-939f-98fb16366b8b",
+      "label": "종달새의 노래",
+      "characters": 386,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:9ee12eff-2e9a-42d8-939f-98fb16366b8b:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "9ee12eff-2e9a-42d8-939f-98fb16366b8b",
+      "label": "종달새의 노래",
+      "characters": 541,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:1f9d4958-2907-4499-a668-dd162631f87a:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "1f9d4958-2907-4499-a668-dd162631f87a",
+      "label": "The Bathers",
+      "characters": 366,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:1f9d4958-2907-4499-a668-dd162631f87a:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "1f9d4958-2907-4499-a668-dd162631f87a",
+      "label": "The Bathers",
+      "characters": 677,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:239d1d8d-51fb-4be6-ad19-8fca2cf3527d:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "239d1d8d-51fb-4be6-ad19-8fca2cf3527d",
+      "label": "The Hand of Man",
+      "characters": 899,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:242ccd23-54e9-403e-898f-cc2afdb77e85:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "242ccd23-54e9-403e-898f-cc2afdb77e85",
+      "label": "Georgia O'Keeffe—Hands and Thimble",
+      "characters": 1372,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:2584fc32-4782-4242-b358-9b8b979247a2:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "2584fc32-4782-4242-b358-9b8b979247a2",
+      "label": "Jean Renoir Sewing",
+      "characters": 481,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:28679aad-c989-47db-9005-1ebd7664485a:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "28679aad-c989-47db-9005-1ebd7664485a",
+      "label": "Stowing Sail",
+      "characters": 1056,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:292f6bf7-931e-4111-add5-2511203e0fd4:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "292f6bf7-931e-4111-add5-2511203e0fd4",
+      "label": "Still Life with Game Fowl",
+      "characters": 1555,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:2a491f50-cde9-418e-83ea-b5b8e66c462a:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "2a491f50-cde9-418e-83ea-b5b8e66c462a",
+      "label": "Woman in a Garden",
+      "characters": 263,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:2a491f50-cde9-418e-83ea-b5b8e66c462a:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "2a491f50-cde9-418e-83ea-b5b8e66c462a",
+      "label": "Woman in a Garden",
+      "characters": 739,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:2aaea731-c25c-4355-909c-cb7ccb57dac5:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "2aaea731-c25c-4355-909c-cb7ccb57dac5",
+      "label": "Poppy Field (Giverny)",
+      "characters": 410,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:2aaea731-c25c-4355-909c-cb7ccb57dac5:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "2aaea731-c25c-4355-909c-cb7ccb57dac5",
+      "label": "Poppy Field (Giverny)",
+      "characters": 517,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:2c9b0dd7-ba3a-4182-91eb-7110473af7c0:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "2c9b0dd7-ba3a-4182-91eb-7110473af7c0",
+      "label": "Under the Wave off Kanagawa (Kanagawa oki nami ura), also known as The Great Wave, from the series \"Thirty-Six Views of Mount Fuji (Fugaku sanjurokkei)\"",
+      "characters": 889,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:2cf3dd5a-2963-4c94-b799-94abd7a3d2e2:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "2cf3dd5a-2963-4c94-b799-94abd7a3d2e2",
+      "label": "두 자매 (테라스에서)",
+      "characters": 396,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:2cf3dd5a-2963-4c94-b799-94abd7a3d2e2:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "2cf3dd5a-2963-4c94-b799-94abd7a3d2e2",
+      "label": "두 자매 (테라스에서)",
+      "characters": 1259,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:2e143982-5901-40a0-9eb4-4521ee8dcf8b:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "2e143982-5901-40a0-9eb4-4521ee8dcf8b",
+      "label": "Nocturne: Blue and Gold—Southampton Water",
+      "characters": 397,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:2e143982-5901-40a0-9eb4-4521ee8dcf8b:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "2e143982-5901-40a0-9eb4-4521ee8dcf8b",
+      "label": "Nocturne: Blue and Gold—Southampton Water",
+      "characters": 721,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:00df0bc1-eb78-462f-a549-0953317274f7:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "00df0bc1-eb78-462f-a549-0953317274f7",
+      "label": "Woman at Her Toilette",
+      "characters": 395,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:019b34c2-0cc8-42d9-acdc-e4e1412b0c74:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "019b34c2-0cc8-42d9-acdc-e4e1412b0c74",
+      "label": "Arrangement in Flesh Color and Brown: Portrait of Arthur Jerome Eddy",
+      "characters": 645,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:03f49c1b-17c1-40ec-895a-26fa2f4769db:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "03f49c1b-17c1-40ec-895a-26fa2f4769db",
+      "label": "청어 그물",
+      "characters": 424,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:03f49c1b-17c1-40ec-895a-26fa2f4769db:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "03f49c1b-17c1-40ec-895a-26fa2f4769db",
+      "label": "청어 그물",
+      "characters": 614,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:07442667-5aab-40fe-925e-a70cf2b4d72b:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "07442667-5aab-40fe-925e-a70cf2b4d72b",
+      "label": "At the Window, rue des Trois Frères",
+      "characters": 525,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:0750b754-ee99-4a1c-8e95-0739a37fb4a0:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "0750b754-ee99-4a1c-8e95-0739a37fb4a0",
+      "label": "Shower Below the Summit (Sanka hakuu), from the series \"Thirty-Six Views of Mount Fuji (Fugaku sanjurokkei)\"",
+      "characters": 1526,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:079fa779-f6fb-4cd9-973f-0ffc696130f0:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "079fa779-f6fb-4cd9-973f-0ffc696130f0",
+      "label": "Oil Sketch for \"A Sunday on La Grande Jatte — 1884\"",
+      "characters": 590,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:07e1c756-ac89-4f4d-bc9d-4ca08eb1873a:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "07e1c756-ac89-4f4d-bc9d-4ca08eb1873a",
+      "label": "Friar Pedro Clubs El Maragato with the Butt of the Gun",
+      "characters": 447,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:07e1c756-ac89-4f4d-bc9d-4ca08eb1873a:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "07e1c756-ac89-4f4d-bc9d-4ca08eb1873a",
+      "label": "Friar Pedro Clubs El Maragato with the Butt of the Gun",
+      "characters": 704,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:09657efb-37ff-41fb-ab4a-73d299132bdf:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "09657efb-37ff-41fb-ab4a-73d299132bdf",
+      "label": "베네쿠르 센강변에서",
+      "characters": 395,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:09657efb-37ff-41fb-ab4a-73d299132bdf:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "09657efb-37ff-41fb-ab4a-73d299132bdf",
+      "label": "베네쿠르 센강변에서",
+      "characters": 610,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:e89c11e9-fcd0-45c7-bf07-577a7162d63a:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "e89c11e9-fcd0-45c7-bf07-577a7162d63a",
+      "label": "The Gulf Stream",
+      "characters": 1987,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:97b2277b-948e-496f-8ddc-36e10f9b673a:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "97b2277b-948e-496f-8ddc-36e10f9b673a",
+      "label": "On the Stage",
+      "characters": 366,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:97b2277b-948e-496f-8ddc-36e10f9b673a:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "97b2277b-948e-496f-8ddc-36e10f9b673a",
+      "label": "On the Stage",
+      "characters": 366,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:4cfd8e88-994e-4e60-8f46-6bd08ae02757:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "4cfd8e88-994e-4e60-8f46-6bd08ae02757",
+      "label": "The Morning Bath",
+      "characters": 699,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:c4346281-3f0f-4e26-b646-3fdfd7c3a528:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "c4346281-3f0f-4e26-b646-3fdfd7c3a528",
+      "label": "Abigail Inskeep Bradford",
+      "characters": 738,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:e0a9c308-a7c6-4679-bd58-efcc68c7cab8:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "e0a9c308-a7c6-4679-bd58-efcc68c7cab8",
+      "label": "Adam and Eve",
+      "characters": 555,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:343dd5a6-4e45-4168-8408-2c123121ddd9:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "343dd5a6-4e45-4168-8408-2c123121ddd9",
+      "label": "Self-Portrait Etching at a Window",
+      "characters": 7619,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:5d5778b9-b566-45bb-9792-ac73d3f488ec:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "5d5778b9-b566-45bb-9792-ac73d3f488ec",
+      "label": "Young Woman at an Open Half-Door",
+      "characters": 446,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:5d5778b9-b566-45bb-9792-ac73d3f488ec:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "5d5778b9-b566-45bb-9792-ac73d3f488ec",
+      "label": "Young Woman at an Open Half-Door",
+      "characters": 481,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:1687df70-4f4b-402c-a3c2-f6303f9a729f:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "1687df70-4f4b-402c-a3c2-f6303f9a729f",
+      "label": "Seated Female Nude",
+      "characters": 1213,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:c1d4b09f-a593-4a36-b743-019418ffc404:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "c1d4b09f-a593-4a36-b743-019418ffc404",
+      "label": "Kostverloren Castle in Decay",
+      "characters": 660,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:05e3b598-0e19-4843-81f2-bd1b21a48fe6:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "05e3b598-0e19-4843-81f2-bd1b21a48fe6",
+      "label": "The Monk in the Cornfield",
+      "characters": 586,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:0b06b9c2-f803-46d4-ab8d-479a27f9be07:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "0b06b9c2-f803-46d4-ab8d-479a27f9be07",
+      "label": "Mère Grégoire",
+      "characters": 410,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:0b06b9c2-f803-46d4-ab8d-479a27f9be07:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "0b06b9c2-f803-46d4-ab8d-479a27f9be07",
+      "label": "Mère Grégoire",
+      "characters": 1988,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:0b8cdb46-9405-4a1e-82fa-f13ed6ea7c7a:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "0b8cdb46-9405-4a1e-82fa-f13ed6ea7c7a",
+      "label": "Rocks at Port-Goulphar, Belle-Île",
+      "characters": 366,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:0b8cdb46-9405-4a1e-82fa-f13ed6ea7c7a:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "0b8cdb46-9405-4a1e-82fa-f13ed6ea7c7a",
+      "label": "Rocks at Port-Goulphar, Belle-Île",
+      "characters": 467,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:0c52fc29-e20e-4288-8a28-4161c67e3244:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "0c52fc29-e20e-4288-8a28-4161c67e3244",
+      "label": "병사들에게 모욕당하는 예수",
+      "characters": 1627,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:30fd10cd-fa37-4ba7-aba5-6ec73c04d985:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "30fd10cd-fa37-4ba7-aba5-6ec73c04d985",
+      "label": "생라자르 역, 노르망디 열차의 도착",
+      "characters": 439,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:30fd10cd-fa37-4ba7-aba5-6ec73c04d985:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "30fd10cd-fa37-4ba7-aba5-6ec73c04d985",
+      "label": "생라자르 역, 노르망디 열차의 도착",
+      "characters": 1453,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:31d9c494-28bd-48e4-bd85-30cf9ae137ca:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "31d9c494-28bd-48e4-bd85-30cf9ae137ca",
+      "label": "아이의 목욕",
+      "characters": 368,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:31d9c494-28bd-48e4-bd85-30cf9ae137ca:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "31d9c494-28bd-48e4-bd85-30cf9ae137ca",
+      "label": "아이의 목욕",
+      "characters": 620,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:333f95ee-9263-4189-9bec-78703a1c8fe8:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "333f95ee-9263-4189-9bec-78703a1c8fe8",
+      "label": "Ballet at the Paris Opéra",
+      "characters": 1100,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:34b420c2-f9ab-4ff1-8866-94f29b5e2d45:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "34b420c2-f9ab-4ff1-8866-94f29b5e2d45",
+      "label": "The Artist's House at Argenteuil",
+      "characters": 394,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:34b420c2-f9ab-4ff1-8866-94f29b5e2d45:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "34b420c2-f9ab-4ff1-8866-94f29b5e2d45",
+      "label": "The Artist's House at Argenteuil",
+      "characters": 524,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:371736ef-981d-43c1-854b-691683ff19f0:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "371736ef-981d-43c1-854b-691683ff19f0",
+      "label": "사과 바구니",
+      "characters": 1235,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:398e26e7-180e-45d4-9315-2e1c39a8c2b4:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "398e26e7-180e-45d4-9315-2e1c39a8c2b4",
+      "label": "The Water Fan",
+      "characters": 1301,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:3a8d135c-cf45-4583-a1c6-f37848499bf5:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "3a8d135c-cf45-4583-a1c6-f37848499bf5",
+      "label": "침실",
+      "characters": 371,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:3a8d135c-cf45-4583-a1c6-f37848499bf5:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "3a8d135c-cf45-4583-a1c6-f37848499bf5",
+      "label": "침실",
+      "characters": 1044,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:553b2a0b-cfb6-46a7-a0df-fcf266220435:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "553b2a0b-cfb6-46a7-a0df-fcf266220435",
+      "label": "Portrait after a Costume Ball (Portrait of Madame Dietz-Monnin)",
+      "characters": 122,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:3ba1361d-8649-4831-8ac1-21f063b6f985:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "3ba1361d-8649-4831-8ac1-21f063b6f985",
+      "label": "Saint George and the Dragon",
+      "characters": 380,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:3ba1361d-8649-4831-8ac1-21f063b6f985:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "3ba1361d-8649-4831-8ac1-21f063b6f985",
+      "label": "Saint George and the Dragon",
+      "characters": 1172,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:3fce30f0-cc9b-498d-b3e2-0be10da9a207:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "3fce30f0-cc9b-498d-b3e2-0be10da9a207",
+      "label": "Standing Bather, Seen from the Back",
+      "characters": 450,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:3fce30f0-cc9b-498d-b3e2-0be10da9a207:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "3fce30f0-cc9b-498d-b3e2-0be10da9a207",
+      "label": "Standing Bather, Seen from the Back",
+      "characters": 617,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:4111fb61-2e15-4027-971f-e86fea21d264:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "4111fb61-2e15-4027-971f-e86fea21d264",
+      "label": "On a Balcony",
+      "characters": 415,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:4111fb61-2e15-4027-971f-e86fea21d264:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "4111fb61-2e15-4027-971f-e86fea21d264",
+      "label": "On a Balcony",
+      "characters": 765,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:414659f6-d2a9-401a-8cfd-36f8946f5f1b:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "414659f6-d2a9-401a-8cfd-36f8946f5f1b",
+      "label": "Old Man with a Gold Chain",
+      "characters": 404,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:414659f6-d2a9-401a-8cfd-36f8946f5f1b:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "414659f6-d2a9-401a-8cfd-36f8946f5f1b",
+      "label": "Old Man with a Gold Chain",
+      "characters": 1328,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:49f527fc-3134-4271-8ad3-90b926762f00:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "49f527fc-3134-4271-8ad3-90b926762f00",
+      "label": "Final Study for \"Bathers at Asnières\"",
+      "characters": 384,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:49f527fc-3134-4271-8ad3-90b926762f00:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "49f527fc-3134-4271-8ad3-90b926762f00",
+      "label": "Final Study for \"Bathers at Asnières\"",
+      "characters": 785,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:4a707701-e6b9-4018-b2bb-7663c47ec66c:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "4a707701-e6b9-4018-b2bb-7663c47ec66c",
+      "label": "The Feast in the House of Simon",
+      "characters": 411,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:4a707701-e6b9-4018-b2bb-7663c47ec66c:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "4a707701-e6b9-4018-b2bb-7663c47ec66c",
+      "label": "The Feast in the House of Simon",
+      "characters": 512,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:4b5593e2-1a59-4ff8-9b42-6b8d79e3780e:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "4b5593e2-1a59-4ff8-9b42-6b8d79e3780e",
+      "label": "바느질하는 젊은 여인",
+      "characters": 381,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:4b5593e2-1a59-4ff8-9b42-6b8d79e3780e:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "4b5593e2-1a59-4ff8-9b42-6b8d79e3780e",
+      "label": "바느질하는 젊은 여인",
+      "characters": 564,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:4b62a0ab-7974-4e2f-ab54-8b8807091245:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "4b62a0ab-7974-4e2f-ab54-8b8807091245",
+      "label": "생타드레스의 해변",
+      "characters": 360,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:4b62a0ab-7974-4e2f-ab54-8b8807091245:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "4b62a0ab-7974-4e2f-ab54-8b8807091245",
+      "label": "생타드레스의 해변",
+      "characters": 1860,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:4c2ae8a9-d3ee-41f3-ad8a-7adda56b4fdf:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "4c2ae8a9-d3ee-41f3-ad8a-7adda56b4fdf",
+      "label": "모자 가게",
+      "characters": 440,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:4c2ae8a9-d3ee-41f3-ad8a-7adda56b4fdf:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "4c2ae8a9-d3ee-41f3-ad8a-7adda56b4fdf",
+      "label": "모자 가게",
+      "characters": 1151,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:4d8ea058-d880-4670-bffe-1048c701d6bf:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "4d8ea058-d880-4670-bffe-1048c701d6bf",
+      "label": "Grapes, Lemons, Pears, and Apples",
+      "characters": 391,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:4d8ea058-d880-4670-bffe-1048c701d6bf:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "4d8ea058-d880-4670-bffe-1048c701d6bf",
+      "label": "Grapes, Lemons, Pears, and Apples",
+      "characters": 812,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:4e5a4afc-cec5-4d87-894f-8b2caa5554e5:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "4e5a4afc-cec5-4d87-894f-8b2caa5554e5",
+      "label": "Under the Wave off Kanagawa (Kanagawa oki nami ura), also known as The Great Wave, from the series \"Thirty-Six Views of Mount Fuji (Fugaku sanjurokkei)\"",
+      "characters": 889,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:4e91b8c3-9203-4569-849e-cc83e6f8d07a:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "4e91b8c3-9203-4569-849e-cc83e6f8d07a",
+      "label": "The Rapids, Hudson River, Adirondacks",
+      "characters": 1260,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:50a693d0-5250-42e9-a358-ac42e738d1a1:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "50a693d0-5250-42e9-a358-ac42e738d1a1",
+      "label": "Green and Blue: The Dancer",
+      "characters": 874,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:544aa72b-29e4-4ff6-8e97-ced88bc49f2e:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "544aa72b-29e4-4ff6-8e97-ced88bc49f2e",
+      "label": "Coast Scene, Bathers",
+      "characters": 424,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:544aa72b-29e4-4ff6-8e97-ced88bc49f2e:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "544aa72b-29e4-4ff6-8e97-ced88bc49f2e",
+      "label": "Coast Scene, Bathers",
+      "characters": 621,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:59ecda55-f15e-46e2-ae26-1fa81be852c2:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "59ecda55-f15e-46e2-ae26-1fa81be852c2",
+      "label": "Coast of Maine",
+      "characters": 379,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:59ecda55-f15e-46e2-ae26-1fa81be852c2:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "59ecda55-f15e-46e2-ae26-1fa81be852c2",
+      "label": "Coast of Maine",
+      "characters": 616,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:5ddbabd8-f4a7-4bdf-a9d4-9aabfe0e1f36:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "5ddbabd8-f4a7-4bdf-a9d4-9aabfe0e1f36",
+      "label": "Seated Woman with a Parasol (study for La Grande Jatte)",
+      "characters": 709,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:634da852-f34d-4bca-b446-c9620560d25c:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "634da852-f34d-4bca-b446-c9620560d25c",
+      "label": "The Laundress",
+      "characters": 869,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:6547b24a-06c1-4f8b-8981-270cfd14e5fe:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "6547b24a-06c1-4f8b-8981-270cfd14e5fe",
+      "label": "Woman Bathing Her Feet in a Brook",
+      "characters": 437,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:6547b24a-06c1-4f8b-8981-270cfd14e5fe:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "6547b24a-06c1-4f8b-8981-270cfd14e5fe",
+      "label": "Woman Bathing Her Feet in a Brook",
+      "characters": 606,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:683e4383-a49f-43a2-b610-8e8939ad1588:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "683e4383-a49f-43a2-b610-8e8939ad1588",
+      "label": "Kohada Koheiji, from the series \"One Hundred Ghost Tales (Hyaku monogatari)\"",
+      "characters": 377,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:683e4383-a49f-43a2-b610-8e8939ad1588:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "683e4383-a49f-43a2-b610-8e8939ad1588",
+      "label": "Kohada Koheiji, from the series \"One Hundred Ghost Tales (Hyaku monogatari)\"",
+      "characters": 1137,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:6964bddb-c405-45c0-9090-26df40a2bc02:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "6964bddb-c405-45c0-9090-26df40a2bc02",
+      "label": "Landscape",
+      "characters": 650,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:6b56aef6-74cf-4dfd-be9b-1bceca2b9ce5:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "6b56aef6-74cf-4dfd-be9b-1bceca2b9ce5",
+      "label": "El Maragato Threatens Friar Pedro de Zaldivia with His Gun",
+      "characters": 447,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:6b56aef6-74cf-4dfd-be9b-1bceca2b9ce5:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "6b56aef6-74cf-4dfd-be9b-1bceca2b9ce5",
+      "label": "El Maragato Threatens Friar Pedro de Zaldivia with His Gun",
+      "characters": 704,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:6d8f7b24-1912-4103-988b-d90a2bc4969a:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "6d8f7b24-1912-4103-988b-d90a2bc4969a",
+      "label": "The Plate of Apples",
+      "characters": 376,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:6d8f7b24-1912-4103-988b-d90a2bc4969a:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "6d8f7b24-1912-4103-988b-d90a2bc4969a",
+      "label": "The Plate of Apples",
+      "characters": 591,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:6f4d882a-bf7f-45f6-89b0-237ec848dd7f:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "6f4d882a-bf7f-45f6-89b0-237ec848dd7f",
+      "label": "화장하는 여인",
+      "characters": 448,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:6f4d882a-bf7f-45f6-89b0-237ec848dd7f:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "6f4d882a-bf7f-45f6-89b0-237ec848dd7f",
+      "label": "화장하는 여인",
+      "characters": 1306,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:70a6d603-e376-4cb2-a8dc-5dd510a182e9:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "70a6d603-e376-4cb2-a8dc-5dd510a182e9",
+      "label": "Terrace and Observation Deck at the Moulin de Blute-Fin, Montmartre",
+      "characters": 448,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:70a6d603-e376-4cb2-a8dc-5dd510a182e9:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "70a6d603-e376-4cb2-a8dc-5dd510a182e9",
+      "label": "Terrace and Observation Deck at the Moulin de Blute-Fin, Montmartre",
+      "characters": 623,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:71a5054f-86be-4873-8f0f-36cc1d0ecb25:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "71a5054f-86be-4873-8f0f-36cc1d0ecb25",
+      "label": "Avenue of Pollard Birches and Poplars",
+      "characters": 585,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:742f2360-cdc1-4b86-807e-7ef4fc661050:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "742f2360-cdc1-4b86-807e-7ef4fc661050",
+      "label": "Water Lily Pond",
+      "characters": 356,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:742f2360-cdc1-4b86-807e-7ef4fc661050:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "742f2360-cdc1-4b86-807e-7ef4fc661050",
+      "label": "Water Lily Pond",
+      "characters": 731,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:74deb2e0-2651-44dc-8e71-36ac87ec63b0:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "74deb2e0-2651-44dc-8e71-36ac87ec63b0",
+      "label": "Auvers, Panoramic View",
+      "characters": 434,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:74deb2e0-2651-44dc-8e71-36ac87ec63b0:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "74deb2e0-2651-44dc-8e71-36ac87ec63b0",
+      "label": "Auvers, Panoramic View",
+      "characters": 555,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:76542b35-025e-4cb2-b783-b78d3e13ac9f:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "76542b35-025e-4cb2-b783-b78d3e13ac9f",
+      "label": "Young Spartan Girls Challenging Boys",
+      "characters": 420,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:76542b35-025e-4cb2-b783-b78d3e13ac9f:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "76542b35-025e-4cb2-b783-b78d3e13ac9f",
+      "label": "Young Spartan Girls Challenging Boys",
+      "characters": 811,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:779539cb-d92f-485e-9014-121364032cdd:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "779539cb-d92f-485e-9014-121364032cdd",
+      "label": "Landscape with Smokestacks",
+      "characters": 1519,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:77d7c491-d84e-4924-aa78-8441cb130aec:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "77d7c491-d84e-4924-aa78-8441cb130aec",
+      "label": "Interrupted Reading",
+      "characters": 423,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:77d7c491-d84e-4924-aa78-8441cb130aec:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "77d7c491-d84e-4924-aa78-8441cb130aec",
+      "label": "Interrupted Reading",
+      "characters": 1316,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:79885bf7-6778-44f3-ade8-47fbb4ed29de:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "79885bf7-6778-44f3-ade8-47fbb4ed29de",
+      "label": "For to Be a Farmer's Boy",
+      "characters": 1259,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:7b8aad36-04b2-4277-bba1-27d46e4fde3f:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "7b8aad36-04b2-4277-bba1-27d46e4fde3f",
+      "label": "Charing Cross Bridge, London",
+      "characters": 403,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:7b8aad36-04b2-4277-bba1-27d46e4fde3f:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "7b8aad36-04b2-4277-bba1-27d46e4fde3f",
+      "label": "Charing Cross Bridge, London",
+      "characters": 608,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:7f79186a-d8a2-4666-a0a1-44034e2bb80c:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "7f79186a-d8a2-4666-a0a1-44034e2bb80c",
+      "label": "Madame Cezanne in a Yellow Chair",
+      "characters": 553,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:7fb4eeb4-f3f8-4b78-8686-14e1b15627aa:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "7fb4eeb4-f3f8-4b78-8686-14e1b15627aa",
+      "label": "Life-Size Black Bass",
+      "characters": 1722,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:801fb545-3018-4680-a6d5-3b6c54eb42e7:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "801fb545-3018-4680-a6d5-3b6c54eb42e7",
+      "label": "수련",
+      "characters": 1264,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:815196fc-6b84-4f45-9a21-91d35ea2b1e6:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "815196fc-6b84-4f45-9a21-91d35ea2b1e6",
+      "label": "Woman and Child at the Well",
+      "characters": 629,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:8180c19c-80d9-44ca-81cf-18f6d650744c:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "8180c19c-80d9-44ca-81cf-18f6d650744c",
+      "label": "Rabbit Warren at Pontoise, Snow",
+      "characters": 449,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:8180c19c-80d9-44ca-81cf-18f6d650744c:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "8180c19c-80d9-44ca-81cf-18f6d650744c",
+      "label": "Rabbit Warren at Pontoise, Snow",
+      "characters": 690,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:82873cb8-2f02-4d47-a2d3-5bde6230af1e:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "82873cb8-2f02-4d47-a2d3-5bde6230af1e",
+      "label": "Watering Place at Marly",
+      "characters": 419,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:82873cb8-2f02-4d47-a2d3-5bde6230af1e:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "82873cb8-2f02-4d47-a2d3-5bde6230af1e",
+      "label": "Watering Place at Marly",
+      "characters": 548,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:8a58e338-8a56-4a77-aa14-5b5f4013e3be:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "8a58e338-8a56-4a77-aa14-5b5f4013e3be",
+      "label": "Saint Martin and the Beggar",
+      "characters": 401,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:8a58e338-8a56-4a77-aa14-5b5f4013e3be:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "8a58e338-8a56-4a77-aa14-5b5f4013e3be",
+      "label": "Saint Martin and the Beggar",
+      "characters": 602,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:8f097065-6acf-40b2-8eb5-91e4ab0382de:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "8f097065-6acf-40b2-8eb5-91e4ab0382de",
+      "label": "Friar Pedro Wrests the Gun from El Maragato",
+      "characters": 447,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:8f097065-6acf-40b2-8eb5-91e4ab0382de:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "8f097065-6acf-40b2-8eb5-91e4ab0382de",
+      "label": "Friar Pedro Wrests the Gun from El Maragato",
+      "characters": 704,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:94023efb-3095-43f6-b0ac-9eed437e606b:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "94023efb-3095-43f6-b0ac-9eed437e606b",
+      "label": "Acrobats at the Cirque Fernando (Francisca and Angelina Wartenberg)",
+      "characters": 399,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:94023efb-3095-43f6-b0ac-9eed437e606b:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "94023efb-3095-43f6-b0ac-9eed437e606b",
+      "label": "Acrobats at the Cirque Fernando (Francisca and Angelina Wartenberg)",
+      "characters": 1726,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:95d91783-c3eb-4dec-9f46-739a791d87f7:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "95d91783-c3eb-4dec-9f46-739a791d87f7",
+      "label": "Souvenir of the Environs of Lake Nemi",
+      "characters": 564,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:98957d76-ceb8-4f66-bd55-408e637e5e11:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "98957d76-ceb8-4f66-bd55-408e637e5e11",
+      "label": "Chrysanthemums",
+      "characters": 344,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:989a5284-adab-47a7-a571-b9ac9cffdc7d:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "989a5284-adab-47a7-a571-b9ac9cffdc7d",
+      "label": "The Banks of the Marne in Winter",
+      "characters": 447,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:989a5284-adab-47a7-a571-b9ac9cffdc7d:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "989a5284-adab-47a7-a571-b9ac9cffdc7d",
+      "label": "The Banks of the Marne in Winter",
+      "characters": 757,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:995dd098-4e12-4ec1-a47f-acdccccd7ce1:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "995dd098-4e12-4ec1-a47f-acdccccd7ce1",
+      "label": "Yellow Dancers (In the Wings)",
+      "characters": 355,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:995dd098-4e12-4ec1-a47f-acdccccd7ce1:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "995dd098-4e12-4ec1-a47f-acdccccd7ce1",
+      "label": "Yellow Dancers (In the Wings)",
+      "characters": 600,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:99d68675-cbe6-43e5-bcba-89cd9841d8fc:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "99d68675-cbe6-43e5-bcba-89cd9841d8fc",
+      "label": "Virgin and Child with an Angel",
+      "characters": 387,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:99d68675-cbe6-43e5-bcba-89cd9841d8fc:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "99d68675-cbe6-43e5-bcba-89cd9841d8fc",
+      "label": "Virgin and Child with an Angel",
+      "characters": 469,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:9d32944e-ba32-42cd-8b95-e3193572dd62:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "9d32944e-ba32-42cd-8b95-e3193572dd62",
+      "label": "Georgia O'Keeffe",
+      "characters": 165,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:9d35da03-dc02-4af4-8942-156a010d0838:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "9d35da03-dc02-4af4-8942-156a010d0838",
+      "label": "물랭 루즈에서",
+      "characters": 448,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:9d35da03-dc02-4af4-8942-156a010d0838:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "9d35da03-dc02-4af4-8942-156a010d0838",
+      "label": "물랭 루즈에서",
+      "characters": 1298,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:a15f73c2-d7f1-41f9-b02c-c14fbf035951:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "a15f73c2-d7f1-41f9-b02c-c14fbf035951",
+      "label": "자화상",
+      "characters": 365,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:a15f73c2-d7f1-41f9-b02c-c14fbf035951:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "a15f73c2-d7f1-41f9-b02c-c14fbf035951",
+      "label": "자화상",
+      "characters": 1704,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:a2cad79e-df04-4c93-90f8-de8d22fd169c:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "a2cad79e-df04-4c93-90f8-de8d22fd169c",
+      "label": "Friar Pedro Binds El Maragato with a Rope",
+      "characters": 447,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:a2cad79e-df04-4c93-90f8-de8d22fd169c:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "a2cad79e-df04-4c93-90f8-de8d22fd169c",
+      "label": "Friar Pedro Binds El Maragato with a Rope",
+      "characters": 704,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:a41a794e-2377-40a8-884b-4be3a7060747:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "a41a794e-2377-40a8-884b-4be3a7060747",
+      "label": "Apples and Grapes",
+      "characters": 432,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:a41a794e-2377-40a8-884b-4be3a7060747:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "a41a794e-2377-40a8-884b-4be3a7060747",
+      "label": "Apples and Grapes",
+      "characters": 557,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:ad6bb453-dfba-4e78-b287-604fe98f7b27:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "ad6bb453-dfba-4e78-b287-604fe98f7b27",
+      "label": "Madame Roulin Rocking the Cradle (La berceuse)",
+      "characters": 446,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:ad6bb453-dfba-4e78-b287-604fe98f7b27:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "ad6bb453-dfba-4e78-b287-604fe98f7b27",
+      "label": "Madame Roulin Rocking the Cradle (La berceuse)",
+      "characters": 775,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:a61852ac-b554-4a9d-9229-ff22c3ef8221:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "a61852ac-b554-4a9d-9229-ff22c3ef8221",
+      "label": "Stacks of Wheat (End of Day, Autumn)",
+      "characters": 379,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:a61852ac-b554-4a9d-9229-ff22c3ef8221:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "a61852ac-b554-4a9d-9229-ff22c3ef8221",
+      "label": "Stacks of Wheat (End of Day, Autumn)",
+      "characters": 1176,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:a981bdd2-cea5-456c-95d1-2e7a5bc58eaa:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "a981bdd2-cea5-456c-95d1-2e7a5bc58eaa",
+      "label": "포르마를리의 센 강, 모래더미",
+      "characters": 423,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:a981bdd2-cea5-456c-95d1-2e7a5bc58eaa:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "a981bdd2-cea5-456c-95d1-2e7a5bc58eaa",
+      "label": "포르마를리의 센 강, 모래더미",
+      "characters": 484,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:ae081495-44a1-4327-9803-aaa3c6edf8ad:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "ae081495-44a1-4327-9803-aaa3c6edf8ad",
+      "label": "Friar Pedro Offers Shoes to El Maragato and Prepares to Push Aside His Gun",
+      "characters": 447,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:ae081495-44a1-4327-9803-aaa3c6edf8ad:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "ae081495-44a1-4327-9803-aaa3c6edf8ad",
+      "label": "Friar Pedro Offers Shoes to El Maragato and Prepares to Push Aside His Gun",
+      "characters": 704,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:b0504f3c-8e3d-4b99-bc6c-65dd0d365026:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "b0504f3c-8e3d-4b99-bc6c-65dd0d365026",
+      "label": "Breaking Storm, Coast of Maine",
+      "characters": 907,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:b1b3d535-0a29-4eb6-afc5-791e5121adfc:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "b1b3d535-0a29-4eb6-afc5-791e5121adfc",
+      "label": "푸르빌의 절벽 산책",
+      "characters": 384,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:b1b3d535-0a29-4eb6-afc5-791e5121adfc:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "b1b3d535-0a29-4eb6-afc5-791e5121adfc",
+      "label": "푸르빌의 절벽 산책",
+      "characters": 1824,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:b430b06c-3a4c-414e-a192-5e370311e2e2:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "b430b06c-3a4c-414e-a192-5e370311e2e2",
+      "label": "Young Girl Holding a Basket",
+      "characters": 380,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:b802d21c-9fa3-4335-a3df-e4ee23ff206a:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "b802d21c-9fa3-4335-a3df-e4ee23ff206a",
+      "label": "Lucie Berard (Child in White)",
+      "characters": 653,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:beb07f39-517a-4f86-bc1e-53ba4f5167b2:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "beb07f39-517a-4f86-bc1e-53ba4f5167b2",
+      "label": "The Crucifixion",
+      "characters": 633,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:bf57b1a6-a747-4112-bf42-dccc1b78fb9c:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "bf57b1a6-a747-4112-bf42-dccc1b78fb9c",
+      "label": "Branch of the Seine near Giverny (Mist)",
+      "characters": 407,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:bf57b1a6-a747-4112-bf42-dccc1b78fb9c:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "bf57b1a6-a747-4112-bf42-dccc1b78fb9c",
+      "label": "Branch of the Seine near Giverny (Mist)",
+      "characters": 804,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:bfd8df9d-d74e-4466-8277-4ad78aab3985:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "bfd8df9d-d74e-4466-8277-4ad78aab3985",
+      "label": "After the Hurricane, Bahamas",
+      "characters": 1103,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:c7cf0daf-4aca-46ad-a119-2eac58ccf8ef:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "c7cf0daf-4aca-46ad-a119-2eac58ccf8ef",
+      "label": "그랑자트 섬의 일요일 오후",
+      "characters": 435,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:c7cf0daf-4aca-46ad-a119-2eac58ccf8ef:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "c7cf0daf-4aca-46ad-a119-2eac58ccf8ef",
+      "label": "그랑자트 섬의 일요일 오후",
+      "characters": 1214,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:c80ad54d-3199-4f41-acd1-daba8488e31a:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "c80ad54d-3199-4f41-acd1-daba8488e31a",
+      "label": "Netting the Fish",
+      "characters": 752,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:c88a0192-269a-46f0-9f78-5e00f736c685:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "c88a0192-269a-46f0-9f78-5e00f736c685",
+      "label": "레스타크에서 본 마르세유 만",
+      "characters": 1337,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:ca730e2d-b305-48c6-a665-1e0ae6d7c0f4:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "ca730e2d-b305-48c6-a665-1e0ae6d7c0f4",
+      "label": "North Woods Club, Adirondacks (The Interrupted Tete-a-Tete)",
+      "characters": 1151,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:cad899a4-4eeb-4406-8faf-fe872dd38a98:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "cad899a4-4eeb-4406-8faf-fe872dd38a98",
+      "label": "헤라클레스와 레르네의 히드라",
+      "characters": 1596,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:cd3607a1-2ae5-4adf-b29f-940afd04690a:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "cd3607a1-2ae5-4adf-b29f-940afd04690a",
+      "label": "The Drinkers",
+      "characters": 408,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:cd3607a1-2ae5-4adf-b29f-940afd04690a:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "cd3607a1-2ae5-4adf-b29f-940afd04690a",
+      "label": "The Drinkers",
+      "characters": 737,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:ce0c5e52-6afb-4628-9a34-37841b5ce023:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "ce0c5e52-6afb-4628-9a34-37841b5ce023",
+      "label": "Violet and Silver—The Deep Sea",
+      "characters": 602,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:ce5f6cf8-9222-42da-b97a-66d442fa274d:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "ce5f6cf8-9222-42da-b97a-66d442fa274d",
+      "label": "The Vase of Tulips",
+      "characters": 395,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:ce5f6cf8-9222-42da-b97a-66d442fa274d:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "ce5f6cf8-9222-42da-b97a-66d442fa274d",
+      "label": "The Vase of Tulips",
+      "characters": 671,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:d25601b3-a6be-46b5-b3ad-ab221366a5a4:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "d25601b3-a6be-46b5-b3ad-ab221366a5a4",
+      "label": "Henri Degas and His Niece Lucie Degas (The Artist's Uncle and Cousin)",
+      "characters": 425,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:d25601b3-a6be-46b5-b3ad-ab221366a5a4:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "d25601b3-a6be-46b5-b3ad-ab221366a5a4",
+      "label": "Henri Degas and His Niece Lucie Degas (The Artist's Uncle and Cousin)",
+      "characters": 1446,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:d38f4e5c-ce7a-4b95-b33f-a9b4fbce1505:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "d38f4e5c-ce7a-4b95-b33f-a9b4fbce1505",
+      "label": "런던 국회의사당",
+      "characters": 446,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:d38f4e5c-ce7a-4b95-b33f-a9b4fbce1505:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "d38f4e5c-ce7a-4b95-b33f-a9b4fbce1505",
+      "label": "런던 국회의사당",
+      "characters": 500,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:d805f839-f6e6-4c24-916f-2b63910fba1f:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "d805f839-f6e6-4c24-916f-2b63910fba1f",
+      "label": "Trees (study for La Grande Jatte)",
+      "characters": 561,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:d9bb7ad4-0a1e-4a2d-b6fd-f338914931ef:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "d9bb7ad4-0a1e-4a2d-b6fd-f338914931ef",
+      "label": "Waterloo Bridge, Gray Weather",
+      "characters": 370,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:d9bb7ad4-0a1e-4a2d-b6fd-f338914931ef:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "d9bb7ad4-0a1e-4a2d-b6fd-f338914931ef",
+      "label": "Waterloo Bridge, Gray Weather",
+      "characters": 703,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:db3e06c9-c6ae-4f2a-83f6-634b190f582a:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "db3e06c9-c6ae-4f2a-83f6-634b190f582a",
+      "label": "Study for Paris Street; Rainy Day",
+      "characters": 176,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:dc973abc-460a-4c87-ad0d-de7bcd1d1974:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "dc973abc-460a-4c87-ad0d-de7bcd1d1974",
+      "label": "The Star",
+      "characters": 193,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:df375685-ab5a-4cdc-9afa-6e152c5fa6db:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "df375685-ab5a-4cdc-9afa-6e152c5fa6db",
+      "label": "The Apostle Jean Journet",
+      "characters": 503,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:df837ab5-77ff-4c30-982f-b8e6b9a85c8a:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "df837ab5-77ff-4c30-982f-b8e6b9a85c8a",
+      "label": "파리의 거리, 비 오는 날",
+      "characters": 396,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:df837ab5-77ff-4c30-982f-b8e6b9a85c8a:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "df837ab5-77ff-4c30-982f-b8e6b9a85c8a",
+      "label": "파리의 거리, 비 오는 날",
+      "characters": 1329,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:dff4c5b9-a1db-4309-9756-a034a02b4b25:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "dff4c5b9-a1db-4309-9756-a034a02b4b25",
+      "label": "Calf's Head and Ox Tongue",
+      "characters": 316,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:dff4c5b9-a1db-4309-9756-a034a02b4b25:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "dff4c5b9-a1db-4309-9756-a034a02b4b25",
+      "label": "Calf's Head and Ox Tongue",
+      "characters": 539,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:e0be2cc3-6fa6-4ba9-ad28-b0e957abcd47:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "e0be2cc3-6fa6-4ba9-ad28-b0e957abcd47",
+      "label": "Croquet Scene",
+      "characters": 390,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:e0be2cc3-6fa6-4ba9-ad28-b0e957abcd47:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "e0be2cc3-6fa6-4ba9-ad28-b0e957abcd47",
+      "label": "Croquet Scene",
+      "characters": 1046,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:e189d60f-d079-459d-aeff-cb41904ad6e9:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "e189d60f-d079-459d-aeff-cb41904ad6e9",
+      "label": "Sketchbook",
+      "characters": 673,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:e3691e9d-52f0-4479-8e2f-c8e1310a615d:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "e3691e9d-52f0-4479-8e2f-c8e1310a615d",
+      "label": "Friar Pedro Shoots El Maragato as His Horse Runs Off",
+      "characters": 406,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:e3691e9d-52f0-4479-8e2f-c8e1310a615d:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "e3691e9d-52f0-4479-8e2f-c8e1310a615d",
+      "label": "Friar Pedro Shoots El Maragato as His Horse Runs Off",
+      "characters": 1653,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:e47e0d3c-f072-4ff4-a12f-f049ac079e78:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "e47e0d3c-f072-4ff4-a12f-f049ac079e78",
+      "label": "Self-Portrait with a Hat",
+      "characters": 338,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:ea65e6ed-6aeb-439b-ac27-75b503472c25:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "ea65e6ed-6aeb-439b-ac27-75b503472c25",
+      "label": "The Place du Havre, Paris",
+      "characters": 594,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:ebcb9a51-87b2-4c0a-9e22-a58468405bab:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "ebcb9a51-87b2-4c0a-9e22-a58468405bab",
+      "label": "Saint Francis Kneeling in Meditation",
+      "characters": 329,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:ebcb9a51-87b2-4c0a-9e22-a58468405bab:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "ebcb9a51-87b2-4c0a-9e22-a58468405bab",
+      "label": "Saint Francis Kneeling in Meditation",
+      "characters": 475,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:eca6ef0e-3870-4b98-9563-0fa47d08d491:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "eca6ef0e-3870-4b98-9563-0fa47d08d491",
+      "label": "Self-Portrait",
+      "characters": 574,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:ee6267db-e005-432a-895d-2ac47c06b79f:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "ee6267db-e005-432a-895d-2ac47c06b79f",
+      "label": "Grey and Silver: Old Battersea Reach",
+      "characters": 395,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:ee6267db-e005-432a-895d-2ac47c06b79f:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "ee6267db-e005-432a-895d-2ac47c06b79f",
+      "label": "Grey and Silver: Old Battersea Reach",
+      "characters": 640,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:eeeda6eb-96b3-4aef-843e-bc9ef96ca1a6:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "eeeda6eb-96b3-4aef-843e-bc9ef96ca1a6",
+      "label": "The Letter",
+      "characters": 486,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:ef426859-ee94-4a65-8477-67cd8af5c325:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "ef426859-ee94-4a65-8477-67cd8af5c325",
+      "label": "Young Peasant Having Her Coffee",
+      "characters": 605,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:f04ff558-e77b-422b-a8f8-c6806041e49e:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "f04ff558-e77b-422b-a8f8-c6806041e49e",
+      "label": "Bordighera",
+      "characters": 410,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:f04ff558-e77b-422b-a8f8-c6806041e49e:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "f04ff558-e77b-422b-a8f8-c6806041e49e",
+      "label": "Bordighera",
+      "characters": 634,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:f07ea2fc-e844-4498-b7be-092a676c7537:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "f07ea2fc-e844-4498-b7be-092a676c7537",
+      "label": "Mount Washington",
+      "characters": 447,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:f07ea2fc-e844-4498-b7be-092a676c7537:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "f07ea2fc-e844-4498-b7be-092a676c7537",
+      "label": "Mount Washington",
+      "characters": 675,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:f278fc11-eb1f-4b6e-84dc-b9e3c3af23e1:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "f278fc11-eb1f-4b6e-84dc-b9e3c3af23e1",
+      "label": "After the Bullfight",
+      "characters": 357,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:f278fc11-eb1f-4b6e-84dc-b9e3c3af23e1:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "f278fc11-eb1f-4b6e-84dc-b9e3c3af23e1",
+      "label": "After the Bullfight",
+      "characters": 704,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:f3cc7ea2-cae0-4756-8a26-d4162dfd025c:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "f3cc7ea2-cae0-4756-8a26-d4162dfd025c",
+      "label": "Maternal Caress",
+      "characters": 599,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:f8fb1c6f-c0c4-4f32-8ea3-b5d4ca7aed68:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "f8fb1c6f-c0c4-4f32-8ea3-b5d4ca7aed68",
+      "label": "Snow at Louveciennes",
+      "characters": 540,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:f9c5e1fe-150a-45e5-b24c-7bda7617044f:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "f9c5e1fe-150a-45e5-b24c-7bda7617044f",
+      "label": "Peach Blossoms",
+      "characters": 446,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:f9c5e1fe-150a-45e5-b24c-7bda7617044f:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "f9c5e1fe-150a-45e5-b24c-7bda7617044f",
+      "label": "Peach Blossoms",
+      "characters": 758,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:fe49ffc7-b702-47cb-ad0c-07904a9a41f1:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "fe49ffc7-b702-47cb-ad0c-07904a9a41f1",
+      "label": "A Peasant Woman Digging in Front of Her Cottage",
+      "characters": 380,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:fe49ffc7-b702-47cb-ad0c-07904a9a41f1:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "fe49ffc7-b702-47cb-ad0c-07904a9a41f1",
+      "label": "A Peasant Woman Digging in Front of Her Cottage",
+      "characters": 847,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:fe625824-346e-4f2a-8605-106a3f9adf5b:short_description_ko",
+      "table": "artworks",
+      "column": "short_description_ko",
+      "kind": "artwork_description",
+      "id": "fe625824-346e-4f2a-8605-106a3f9adf5b",
+      "label": "The Crystal Palace",
+      "characters": 448,
+      "cached": true
+    },
+    {
+      "cacheKey": "artworks:fe625824-346e-4f2a-8605-106a3f9adf5b:historical_context_ko",
+      "table": "artworks",
+      "column": "historical_context_ko",
+      "kind": "historical_context",
+      "id": "fe625824-346e-4f2a-8605-106a3f9adf5b",
+      "label": "The Crystal Palace",
+      "characters": 822,
+      "cached": true
+    },
+    {
+      "cacheKey": "artist_profiles:73248647-d677-435a-9f34-77a41de2ce49:short_bio_ko",
+      "table": "artist_profiles",
+      "column": "short_bio_ko",
+      "kind": "artist_bio",
+      "id": "73248647-d677-435a-9f34-77a41de2ce49",
+      "label": "방혜자",
+      "characters": 32,
+      "cached": true
+    }
+  ]
+}

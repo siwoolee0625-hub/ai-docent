@@ -1,0 +1,677 @@
+{
+  "before": {
+    "curated_profiles": 57,
+    "unique_catalog_artists": 299,
+    "uncovered_artists": 231
+  },
+  "selected": [
+    {
+      "key": "jan-steen",
+      "display": "얀 스텐",
+      "artist": "Jan Steen",
+      "artist_ko": "얀 스텐",
+      "count": 9,
+      "variants": [
+        "얀 스텐",
+        "Jan Steen",
+        "얀 스테인"
+      ]
+    },
+    {
+      "key": "jacob-van-ruisdael",
+      "display": "야코프 판 라위스달",
+      "artist": "Jacob van Ruisdael",
+      "artist_ko": "야코프 판 라위스달",
+      "count": 8,
+      "variants": [
+        "야코프 판 라위스달",
+        "Jacob van Ruisdael",
+        "야코프 반 라이스달"
+      ]
+    },
+    {
+      "key": "anthony-van-dyck",
+      "display": "안토니 반 다이크",
+      "artist": "Anthony van Dyck",
+      "artist_ko": "안토니 반 다이크",
+      "count": 7,
+      "variants": [
+        "안토니 반 다이크",
+        "Anthony van Dyck"
+      ]
+    },
+    {
+      "key": "gustave-moreau",
+      "display": "귀스타브 모로",
+      "artist": "Gustave Moreau",
+      "artist_ko": "귀스타브 모로",
+      "count": 5,
+      "variants": [
+        "귀스타브 모로",
+        "Gustave Moreau"
+      ]
+    },
+    {
+      "key": "alfred-stieglitz",
+      "display": "알프레드 스티글리츠",
+      "artist": "Alfred Stieglitz",
+      "artist_ko": "알프레드 스티글리츠",
+      "count": 4,
+      "variants": [
+        "알프레드 스티글리츠",
+        "Alfred Stieglitz"
+      ]
+    },
+    {
+      "key": "jacques-louis-david",
+      "display": "Jacques Louis David",
+      "artist": "Jacques Louis David",
+      "artist_ko": "자크루이 다비드",
+      "count": 4,
+      "variants": [
+        "Jacques Louis David",
+        "자크루이 다비드",
+        "David, Jacques-Louis"
+      ]
+    },
+    {
+      "key": "eugene-delacroix",
+      "display": "외젠 들라크루아",
+      "artist": "Eugène Delacroix",
+      "artist_ko": "외젠 들라크루아",
+      "count": 4,
+      "variants": [
+        "외젠 들라크루아",
+        "Eugène Delacroix",
+        "Delacroix, Eugène"
+      ]
+    },
+    {
+      "key": "hans-memling",
+      "display": "한스 멤링",
+      "artist": "Hans Memling",
+      "artist_ko": "한스 멤링",
+      "count": 3,
+      "variants": [
+        "한스 멤링",
+        "Hans Memling"
+      ]
+    },
+    {
+      "key": "kim-hong-do",
+      "display": "김홍도",
+      "artist": "김홍도",
+      "artist_ko": "김홍도",
+      "count": 3,
+      "variants": [
+        "김홍도"
+      ]
+    },
+    {
+      "key": "shin-yun-bok",
+      "display": "신윤복",
+      "artist": "신윤복",
+      "artist_ko": "신윤복",
+      "count": 2,
+      "variants": [
+        "신윤복"
+      ]
+    },
+    {
+      "key": "jeong-seon",
+      "display": "정선",
+      "artist": "정선",
+      "artist_ko": "정선",
+      "count": 2,
+      "variants": [
+        "정선"
+      ]
+    },
+    {
+      "key": "an-jung-sik",
+      "display": "안중식",
+      "artist": "An Jung-sik",
+      "artist_ko": "안중식",
+      "count": 2,
+      "variants": [
+        "안중식",
+        "An Jung-sik"
+      ]
+    },
+    {
+      "key": "chae-yong-shin",
+      "display": "Chae Yongshin",
+      "artist": "Chae Yongshin",
+      "artist_ko": null,
+      "count": 1,
+      "variants": [
+        "Chae Yongshin"
+      ]
+    },
+    {
+      "key": "charles-le-brun",
+      "display": "샤를 르 브룅",
+      "artist": "Charles Le Brun",
+      "artist_ko": "샤를 르 브룅",
+      "count": 2,
+      "variants": [
+        "샤를 르 브룅",
+        "Charles Le Brun"
+      ]
+    },
+    {
+      "key": "jean-antoine-houdon",
+      "display": "장앙투안 우동",
+      "artist": "Jean Antoine Houdon",
+      "artist_ko": "장앙투안 우동",
+      "count": 2,
+      "variants": [
+        "장앙투안 우동",
+        "Jean Antoine Houdon"
+      ]
+    },
+    {
+      "key": "john-singer-sargent",
+      "display": "John Singer Sargent",
+      "artist": "John Singer Sargent",
+      "artist_ko": null,
+      "count": 2,
+      "variants": [
+        "John Singer Sargent"
+      ]
+    },
+    {
+      "key": "georges-de-la-tour",
+      "display": "조르주 드 라 투르",
+      "artist": "Georges de La Tour",
+      "artist_ko": "조르주 드 라 투르",
+      "count": 2,
+      "variants": [
+        "조르주 드 라 투르",
+        "Georges de La Tour"
+      ]
+    },
+    {
+      "key": "nicolas-poussin",
+      "display": "니콜라 푸생",
+      "artist": "Nicolas Poussin",
+      "artist_ko": "니콜라 푸생",
+      "count": 2,
+      "variants": [
+        "니콜라 푸생",
+        "Nicolas Poussin"
+      ]
+    },
+    {
+      "key": "rembrandt-peale",
+      "display": "Rembrandt Peale",
+      "artist": "Rembrandt Peale",
+      "artist_ko": null,
+      "count": 2,
+      "variants": [
+        "Rembrandt Peale"
+      ]
+    },
+    {
+      "key": "john-singleton-copley",
+      "display": "존 싱글턴 코플리",
+      "artist": "John Singleton Copley",
+      "artist_ko": "존 싱글턴 코플리",
+      "count": 2,
+      "variants": [
+        "존 싱글턴 코플리",
+        "John Singleton Copley"
+      ]
+    },
+    {
+      "key": "auguste-rodin",
+      "display": "오귀스트 로댕",
+      "artist": "Auguste Rodin",
+      "artist_ko": "오귀스트 로댕",
+      "count": 2,
+      "variants": [
+        "오귀스트 로댕",
+        "Auguste Rodin"
+      ]
+    },
+    {
+      "key": "jmw-turner",
+      "display": "조지프 말러드 윌리엄 터너",
+      "artist": "Joseph Mallord William Turner",
+      "artist_ko": "조지프 말러드 윌리엄 터너",
+      "count": 2,
+      "variants": [
+        "조지프 말러드 윌리엄 터너",
+        "Joseph Mallord William Turner"
+      ]
+    },
+    {
+      "key": "jan-van-eyck",
+      "display": "얀 반 에이크",
+      "artist": "Jan van Eyck",
+      "artist_ko": "얀 반 에이크",
+      "count": 2,
+      "variants": [
+        "얀 반 에이크",
+        "Jan van Eyck"
+      ]
+    },
+    {
+      "key": "francois-boucher",
+      "display": "프랑수아 부셰",
+      "artist": "François Boucher",
+      "artist_ko": "프랑수아 부셰",
+      "count": 2,
+      "variants": [
+        "프랑수아 부셰",
+        "François Boucher"
+      ]
+    },
+    {
+      "key": "thomas-eakins",
+      "display": "토마스 에이킨스",
+      "artist": "Thomas Eakins",
+      "artist_ko": "토마스 에이킨스",
+      "count": 2,
+      "variants": [
+        "토마스 에이킨스",
+        "Thomas Eakins"
+      ]
+    },
+    {
+      "key": "francisco-de-zurbaran",
+      "display": "프란시스코 데 수르바란",
+      "artist": "Francisco de Zurbarán",
+      "artist_ko": "프란시스코 데 수르바란",
+      "count": 2,
+      "variants": [
+        "프란시스코 데 수르바란",
+        "Francisco de Zurbarán"
+      ]
+    },
+    {
+      "key": "hans-holbein-the-younger",
+      "display": "한스 홀바인",
+      "artist": "Hans Holbein the Younger",
+      "artist_ko": "한스 홀바인",
+      "count": 2,
+      "variants": [
+        "한스 홀바인",
+        "Hans Holbein the Younger"
+      ]
+    },
+    {
+      "key": "henri-de-toulouse-lautrec",
+      "display": "앙리 드 툴루즈로트레크",
+      "artist": "Henri de Toulouse-Lautrec",
+      "artist_ko": "앙리 드 툴루즈로트레크",
+      "count": 2,
+      "variants": [
+        "앙리 드 툴루즈로트레크",
+        "Henri de Toulouse-Lautrec"
+      ]
+    },
+    {
+      "key": "sandro-botticelli",
+      "display": "Sandro Botticelli",
+      "artist": "Sandro Botticelli",
+      "artist_ko": "산드로 보티첼리",
+      "count": 3,
+      "variants": [
+        "Sandro Botticelli",
+        "산드로 보티첼리",
+        "Botticelli (Alessandro di Mariano Filipepi)"
+      ]
+    },
+    {
+      "key": "elisabeth-vigee-le-brun",
+      "display": "엘리자베스 루이 비제 르 브룅",
+      "artist": "Elisabeth Louise Vigée Le Brun",
+      "artist_ko": "엘리자베스 루이 비제 르 브룅",
+      "count": 1,
+      "variants": [
+        "엘리자베스 루이 비제 르 브룅",
+        "Elisabeth Louise Vigée Le Brun"
+      ]
+    },
+    {
+      "key": "jean-leon-gerome",
+      "display": "장레옹 제롬",
+      "artist": "Jean-Léon Gérôme",
+      "artist_ko": "장레옹 제롬",
+      "count": 1,
+      "variants": [
+        "장레옹 제롬",
+        "Jean-Léon Gérôme"
+      ]
+    },
+    {
+      "key": "bartolome-esteban-murillo",
+      "display": "바르톨로메 에스테반 무리요",
+      "artist": "Bartolomé Estebán Murillo",
+      "artist_ko": "바르톨로메 에스테반 무리요",
+      "count": 1,
+      "variants": [
+        "바르톨로메 에스테반 무리요",
+        "Bartolomé Estebán Murillo"
+      ]
+    },
+    {
+      "key": "salvador-dali",
+      "display": "Salvador Dalí",
+      "artist": "Salvador Dalí",
+      "artist_ko": null,
+      "count": 1,
+      "variants": [
+        "Salvador Dalí"
+      ]
+    },
+    {
+      "key": "henri-rousseau",
+      "display": "Henri Rousseau",
+      "artist": "Henri Rousseau",
+      "artist_ko": "앙리 루소",
+      "count": 2,
+      "variants": [
+        "Henri Rousseau",
+        "앙리 루소",
+        "Henri Rousseau (le Douanier)"
+      ]
+    },
+    {
+      "key": "andy-warhol",
+      "display": "Andy Warhol",
+      "artist": "Andy Warhol",
+      "artist_ko": null,
+      "count": 1,
+      "variants": [
+        "Andy Warhol"
+      ]
+    },
+    {
+      "key": "aubrey-beardsley",
+      "display": "Aubrey Vincent Beardsley",
+      "artist": "Aubrey Vincent Beardsley",
+      "artist_ko": null,
+      "count": 1,
+      "variants": [
+        "Aubrey Vincent Beardsley"
+      ]
+    },
+    {
+      "key": "george-caleb-bingham",
+      "display": "George Caleb Bingham",
+      "artist": "George Caleb Bingham",
+      "artist_ko": null,
+      "count": 1,
+      "variants": [
+        "George Caleb Bingham"
+      ]
+    },
+    {
+      "key": "luis-melendez",
+      "display": "Luis Meléndez",
+      "artist": "Luis Meléndez",
+      "artist_ko": null,
+      "count": 1,
+      "variants": [
+        "Luis Meléndez"
+      ]
+    },
+    {
+      "key": "jean-baptiste-simeon-chardin",
+      "display": "장바티스트시메옹 샤르댕",
+      "artist": "Jean Siméon Chardin",
+      "artist_ko": "장바티스트시메옹 샤르댕",
+      "count": 1,
+      "variants": [
+        "장바티스트시메옹 샤르댕",
+        "Jean Siméon Chardin"
+      ]
+    },
+    {
+      "key": "giovanni-bellini",
+      "display": "조반니 벨리니",
+      "artist": "Giovanni Bellini",
+      "artist_ko": "조반니 벨리니",
+      "count": 1,
+      "variants": [
+        "조반니 벨리니",
+        "Giovanni Bellini"
+      ]
+    },
+    {
+      "key": "jean-baptiste-carpeaux",
+      "display": "장바티스트 카르포",
+      "artist": "Jean-Baptiste Carpeaux",
+      "artist_ko": "장바티스트 카르포",
+      "count": 1,
+      "variants": [
+        "장바티스트 카르포",
+        "Jean-Baptiste Carpeaux"
+      ]
+    },
+    {
+      "key": "pierre-puvis-de-chavannes",
+      "display": "피에르 퓌뷔 드 샤반",
+      "artist": "Pierre Puvis de Chavannes",
+      "artist_ko": "피에르 퓌뷔 드 샤반",
+      "count": 1,
+      "variants": [
+        "피에르 퓌뷔 드 샤반",
+        "Pierre Puvis de Chavannes"
+      ]
+    },
+    {
+      "key": "pieter-bruegel-the-elder",
+      "display": "Pieter Bruegel the Elder",
+      "artist": "Pieter Bruegel the Elder",
+      "artist_ko": null,
+      "count": 1,
+      "variants": [
+        "Pieter Bruegel the Elder"
+      ]
+    },
+    {
+      "key": "jacopo-bassano",
+      "display": "야코포 바사노",
+      "artist": "Jacopo Bassano (Jacopo da Ponte)",
+      "artist_ko": "야코포 바사노",
+      "count": 1,
+      "variants": [
+        "야코포 바사노",
+        "Jacopo Bassano (Jacopo da Ponte)"
+      ]
+    },
+    {
+      "key": "caravaggio",
+      "display": "카라바조",
+      "artist": "Caravaggio (Michelangelo Merisi)",
+      "artist_ko": "카라바조",
+      "count": 1,
+      "variants": [
+        "카라바조",
+        "Caravaggio (Michelangelo Merisi)"
+      ]
+    },
+    {
+      "key": "gerard-david",
+      "display": "게라르드 다비드",
+      "artist": "Gerard David",
+      "artist_ko": "게라르드 다비드",
+      "count": 1,
+      "variants": [
+        "게라르드 다비드",
+        "Gerard David"
+      ]
+    },
+    {
+      "key": "honore-daumier",
+      "display": "오노레 도미에",
+      "artist": "Honoré Daumier",
+      "artist_ko": "오노레 도미에",
+      "count": 1,
+      "variants": [
+        "오노레 도미에",
+        "Honoré Daumier"
+      ]
+    },
+    {
+      "key": "jean-francois-millet",
+      "display": "장프랑수아 밀레",
+      "artist": "Jean-François Millet",
+      "artist_ko": "장프랑수아 밀레",
+      "count": 1,
+      "variants": [
+        "장프랑수아 밀레",
+        "Jean-François Millet"
+      ]
+    },
+    {
+      "key": "raphael",
+      "display": "라파엘로",
+      "artist": "Raphael",
+      "artist_ko": "라파엘로",
+      "count": 2,
+      "variants": [
+        "라파엘로",
+        "Raphael",
+        "라파엘로 산치오",
+        "Raphael (Raffaello Sanzio or Santi)"
+      ]
+    },
+    {
+      "key": "franz-anton-bustelli",
+      "display": "프란츠 안톤 부스텔리",
+      "artist": "Franz Anton Bustelli",
+      "artist_ko": "프란츠 안톤 부스텔리",
+      "count": 1,
+      "variants": [
+        "프란츠 안톤 부스텔리",
+        "Franz Anton Bustelli"
+      ]
+    }
+  ],
+  "top20_remaining": [
+    {
+      "display": "윤두서",
+      "artist": "윤두서",
+      "artist_ko": "윤두서",
+      "count": 3
+    },
+    {
+      "display": "오거스터스 세인트고던즈",
+      "artist": "Augustus Saint-Gaudens",
+      "artist_ko": "오거스터스 세인트고던즈",
+      "count": 2
+    },
+    {
+      "display": "에마누엘 로이체",
+      "artist": "Emanuel Leutze",
+      "artist_ko": "에마누엘 로이체",
+      "count": 1
+    },
+    {
+      "display": "Dr. Paul-Ferdinand Gachet",
+      "artist": "Dr. Paul-Ferdinand Gachet",
+      "artist_ko": null,
+      "count": 1
+    },
+    {
+      "display": "구에르치노",
+      "artist": "Guercino (Giovanni Francesco Barbieri)",
+      "artist_ko": "구에르치노",
+      "count": 1
+    },
+    {
+      "display": "장오귀스트도미니크 앵그르",
+      "artist": "Jean Auguste Dominique Ingres",
+      "artist_ko": "장오귀스트도미니크 앵그르",
+      "count": 1
+    },
+    {
+      "display": "Joos van Cleve",
+      "artist": "Joos van Cleve",
+      "artist_ko": null,
+      "count": 1
+    },
+    {
+      "display": "Giovanni Battista Foggini",
+      "artist": "Giovanni Battista Foggini",
+      "artist_ko": null,
+      "count": 1
+    },
+    {
+      "display": "John Frederick Kensett",
+      "artist": "John Frederick Kensett",
+      "artist_ko": null,
+      "count": 1
+    },
+    {
+      "display": "Juan Martínez Montañés",
+      "artist": "Juan Martínez Montañés",
+      "artist_ko": null,
+      "count": 1
+    },
+    {
+      "display": "프레더릭 에드윈 처치",
+      "artist": "Frederic Edwin Church",
+      "artist_ko": "프레더릭 에드윈 처치",
+      "count": 1
+    },
+    {
+      "display": "Charles-Honoré Lannuier",
+      "artist": "Charles-Honoré Lannuier",
+      "artist_ko": null,
+      "count": 1
+    },
+    {
+      "display": "C. Liger",
+      "artist": "C. Liger",
+      "artist_ko": null,
+      "count": 1
+    },
+    {
+      "display": "나혜석",
+      "artist": "NA Haesuck",
+      "artist_ko": "나혜석",
+      "count": 1
+    },
+    {
+      "display": "Sabatino de Angelis",
+      "artist": "Sabatino de Angelis",
+      "artist_ko": null,
+      "count": 1
+    },
+    {
+      "display": "Walter Greaves",
+      "artist": "Walter Greaves",
+      "artist_ko": null,
+      "count": 1
+    },
+    {
+      "display": "카날레토",
+      "artist": "Canaletto (Giovanni Antonio Canal)",
+      "artist_ko": "카날레토",
+      "count": 1
+    },
+    {
+      "display": "Ammi Phillips",
+      "artist": "Ammi Phillips",
+      "artist_ko": null,
+      "count": 1
+    },
+    {
+      "display": "Daniel Pabst",
+      "artist": "Daniel Pabst",
+      "artist_ko": null,
+      "count": 1
+    },
+    {
+      "display": "Joseph Wright (Wright of Derby)",
+      "artist": "Joseph Wright (Wright of Derby)",
+      "artist_ko": null,
+      "count": 1
+    }
+  ]
+}

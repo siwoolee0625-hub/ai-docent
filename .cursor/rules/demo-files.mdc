@@ -1,0 +1,19 @@
+---
+description: STOP — frozen Wanted demo files; require "apply this to demo too"
+globs: components/demo/**,app/demo/**
+alwaysApply: false
+---
+
+# Frozen Wanted demo files
+
+This path is frozen. Do not edit it unless the user explicitly wrote:
+
+`apply this to demo too`
+
+Do not infer permission. Do not refactor demo to stay in sync with the normal app.
+
+Allowed without that phrase only:
+
+- critical security fixes
+- severe production-breaking bug fixes
+- shared data/API safety that does not change demo UX

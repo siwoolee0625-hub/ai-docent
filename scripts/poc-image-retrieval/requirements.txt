@@ -1,0 +1,8 @@
+# Isolated offline PoC only — install into scripts/poc-image-retrieval/.venv
+# Do NOT add these to the Next.js app package.json.
+torch
+torchvision
+open_clip_torch
+pillow
+numpy
+requests

@@ -1,0 +1,434 @@
+{
+  "A_raw_named_catalog_strings": 299,
+  "B_normalized_human_artists": 283,
+  "C_curated_profile_objects": 248,
+  "D_catalog_names_resolved_by_aliases": 264,
+  "E_excluded_non_human_unknown": 16,
+  "F_unresolved_human_artists": 19,
+  "human_coverage_pct": 93.3,
+  "catalog_alias_coverage_pct": 88.3,
+  "batch2": {
+    "count": 50,
+    "avg_life": 7.44,
+    "avg_art": 6.26,
+    "src2": 50,
+    "table": [
+      {
+        "artist": "George E. Ohr",
+        "descriptor": "미국 도예가 · 스튜디오 도예",
+        "lifespan": "1857–1918",
+        "sources": 3
+      },
+      {
+        "artist": "Candace Wheeler",
+        "descriptor": "미국 디자이너 · 직물 · 실내장식",
+        "lifespan": "1827–1923",
+        "sources": 3
+      },
+      {
+        "artist": "Ammi Phillips",
+        "descriptor": "미국 화가 · 민속 초상",
+        "lifespan": "1788–1865",
+        "sources": 3
+      },
+      {
+        "artist": "William Michael Harnett",
+        "descriptor": "미국 화가 · 트롱프뢰유 정물",
+        "lifespan": "1848–1892",
+        "sources": 3
+      },
+      {
+        "artist": "Charles Balthazar Julien Févret de Saint-Mémin",
+        "descriptor": "프랑스·미국 초상 · 물리오트레이스 · 판화",
+        "lifespan": "1770–1852",
+        "sources": 3
+      },
+      {
+        "artist": "John La Farge",
+        "descriptor": "미국 화가 · 스테인드글라스 · 장식미술",
+        "lifespan": "1835–1910",
+        "sources": 3
+      },
+      {
+        "artist": "Lilly Martin Spencer",
+        "descriptor": "미국 화가 · 가정 풍속화",
+        "lifespan": "1822–1902",
+        "sources": 3
+      },
+      {
+        "artist": "Kim Jeong-hui",
+        "descriptor": "조선 서화가 · 금석학 · 추사체",
+        "lifespan": "1786–1856",
+        "sources": 3
+      },
+      {
+        "artist": "Yun Du-seo",
+        "descriptor": "조선 화가 · 문인화 · 초상",
+        "lifespan": "1668–1715",
+        "sources": 3
+      },
+      {
+        "artist": "Charles-Honoré Lannuier",
+        "descriptor": "프랑스·미국 가구 장인 · 페더럴·엠파이어",
+        "lifespan": "1779–1819",
+        "sources": 3
+      },
+      {
+        "artist": "Walter Greaves",
+        "descriptor": "영국 화가 · 에칭 · 첼시 풍경",
+        "lifespan": "1846–1930",
+        "sources": 3
+      },
+      {
+        "artist": "Daniel Pabst",
+        "descriptor": "미국 가구 장인 · 필라델피아 · 미적 운동",
+        "lifespan": "1826–1910",
+        "sources": 3
+      },
+      {
+        "artist": "Benjamin Randolph",
+        "descriptor": "미국 가구 장인 · 필라델피아 칩펜데일",
+        "lifespan": "1721–1791",
+        "sources": 3
+      },
+      {
+        "artist": "Thomas Toft",
+        "descriptor": "영국 도예가 · 슬립웨어",
+        "lifespan": "active c.1660–1680s",
+        "sources": 3
+      },
+      {
+        "artist": "Matthias Walbaum",
+        "descriptor": "독일 금세공사 · 아우크스부르크",
+        "lifespan": "1554–1632",
+        "sources": 3
+      },
+      {
+        "artist": "John Hull",
+        "descriptor": "미국 은세공사 · 보스턴 식민지",
+        "lifespan": "1624–1683",
+        "sources": 3
+      },
+      {
+        "artist": "Karl L. H. Müller",
+        "descriptor": "독일·미국 디자이너 · 도자 조형",
+        "lifespan": "c.1820–1887",
+        "sources": 3
+      },
+      {
+        "artist": "Francesco di Giorgio Martini",
+        "descriptor": "이탈리아 건축가 · 화가 · 공학자",
+        "lifespan": "1439–1501",
+        "sources": 3
+      },
+      {
+        "artist": "Diego de Pesquera",
+        "descriptor": "스페인 조각가 · 르네상스 목조·석조",
+        "lifespan": "active 1560s–1580s",
+        "sources": 3
+      },
+      {
+        "artist": "Jean-Louis Lemoyne",
+        "descriptor": "프랑스 조각가 · 로코코 · 초상 흉상",
+        "lifespan": "1665–1755",
+        "sources": 3
+      },
+      {
+        "artist": "Simon Pantin I",
+        "descriptor": "프랑스·영국 은세공사 · 위그노",
+        "lifespan": "c.1672–1733",
+        "sources": 3
+      },
+      {
+        "artist": "Léonard Limosin",
+        "descriptor": "프랑스 에나멜 화가 · 리모주",
+        "lifespan": "c.1505–c.1577",
+        "sources": 3
+      },
+      {
+        "artist": "Alexandre-Jean Oppenordt",
+        "descriptor": "네덜란드·프랑스 가구 장인 · 루이 14세",
+        "lifespan": "1639–1715",
+        "sources": 3
+      },
+      {
+        "artist": "Michiel Sweerts",
+        "descriptor": "플랑드르 화가 · 로마 · 풍속·아카데미",
+        "lifespan": "1618–1664",
+        "sources": 3
+      },
+      {
+        "artist": "Sarah Goodridge",
+        "descriptor": "미국 화가 · 미니어처 초상",
+        "lifespan": "1788–1853",
+        "sources": 3
+      },
+      {
+        "artist": "Ralph Earl",
+        "descriptor": "미국 화가 · 식민지·초기공화국 초상",
+        "lifespan": "1751–1801",
+        "sources": 3
+      },
+      {
+        "artist": "Valentin Bousch",
+        "descriptor": "프랑스 스테인드글라스 화가 · 르네상스",
+        "lifespan": "active 1514–1541",
+        "sources": 3
+      },
+      {
+        "artist": "François Thomas Germain",
+        "descriptor": "프랑스 은세공사 · 조각적 은기",
+        "lifespan": "1726–1791",
+        "sources": 3
+      },
+      {
+        "artist": "John White Alexander",
+        "descriptor": "미국 화가 · 초상 · 상징주의적 인물",
+        "lifespan": "1856–1915",
+        "sources": 3
+      },
+      {
+        "artist": "Balthasar Permoser",
+        "descriptor": "독일 조각가 · 바로크",
+        "lifespan": "1651–1732",
+        "sources": 3
+      },
+      {
+        "artist": "Filippo Negroli",
+        "descriptor": "이탈리아 갑주 장인 · 밀라노 · 과장갑",
+        "lifespan": "c.1510–1579",
+        "sources": 3
+      },
+      {
+        "artist": "Jacopo Barozzi da Vignola",
+        "descriptor": "이탈리아 건축가 · 매너리즘",
+        "lifespan": "1507–1573",
+        "sources": 3
+      },
+      {
+        "artist": "Gilles Joubert",
+        "descriptor": "프랑스 가구 장인 · 왕실 에베니스트",
+        "lifespan": "1689–1775",
+        "sources": 3
+      },
+      {
+        "artist": "Johann Gottlieb Kirchner",
+        "descriptor": "독일 도자 조형가 · 마이센",
+        "lifespan": "1706–1768",
+        "sources": 3
+      },
+      {
+        "artist": "Martin Carlin",
+        "descriptor": "독일·프랑스 가구 장인 · 파리 궁정",
+        "lifespan": "c.1730–1785",
+        "sources": 3
+      },
+      {
+        "artist": "Pietro Lorenzetti",
+        "descriptor": "이탈리아 화가 · 시에나 고딕",
+        "lifespan": "c.1280–c.1348",
+        "sources": 3
+      },
+      {
+        "artist": "Bernat Martorell",
+        "descriptor": "카탈루냐 화가 · 국제 고딕",
+        "lifespan": "c.1400–1452",
+        "sources": 3
+      },
+      {
+        "artist": "Philips Wouwerman",
+        "descriptor": "네덜란드 화가 · 말·풍속 풍경",
+        "lifespan": "1619–1668",
+        "sources": 3
+      },
+      {
+        "artist": "Jozef Israëls",
+        "descriptor": "네덜란드 화가 · 헤이그 파 · 농어민 풍속",
+        "lifespan": "1824–1911",
+        "sources": 3
+      },
+      {
+        "artist": "Willem Witsen",
+        "descriptor": "네덜란드 화가 · 판화가 · 암스테르담 인상파",
+        "lifespan": "1860–1923",
+        "sources": 3
+      },
+      {
+        "artist": "Pieter Codde",
+        "descriptor": "네덜란드 화가 · 풍속 · 초상",
+        "lifespan": "1599–1678",
+        "sources": 3
+      },
+      {
+        "artist": "Pieter Soutman",
+        "descriptor": "네덜란드 화가 · 판화가 · 하를럼",
+        "lifespan": "c.1593/1601–1657",
+        "sources": 3
+      },
+      {
+        "artist": "Jules Breton",
+        "descriptor": "프랑스 화가 · 농촌 풍속 · 자연주의",
+        "lifespan": "1827–1906",
+        "sources": 3
+      },
+      {
+        "artist": "Jürgen Ovens",
+        "descriptor": "독일·네덜란드 화가 · 초상",
+        "lifespan": "1623–1678",
+        "sources": 3
+      },
+      {
+        "artist": "Jurriaen Andriessen",
+        "descriptor": "네덜란드 화가 · 벽화 · 장식 회화",
+        "lifespan": "1742–1819",
+        "sources": 3
+      },
+      {
+        "artist": "Myōchin Muneakira",
+        "descriptor": "일본 갑주 장인 · 면구",
+        "lifespan": "active early 18th century",
+        "sources": 3
+      },
+      {
+        "artist": "Jean Brandely",
+        "descriptor": "프랑스 조각가 · 가구 장식 조각",
+        "lifespan": "active mid-19th century",
+        "sources": 3
+      },
+      {
+        "artist": "Abbondio Stazio",
+        "descriptor": "이탈리아·스위스 스투코 장인 · 베네치아",
+        "lifespan": "1663–1757",
+        "sources": 3
+      },
+      {
+        "artist": "James Morisset",
+        "descriptor": "영국 금세공사 · 에나멜 장식 도검",
+        "lifespan": "1730–1815",
+        "sources": 3
+      },
+      {
+        "artist": "Michel Lasne",
+        "descriptor": "프랑스 판화가 · 동판화",
+        "lifespan": "1590–1667",
+        "sources": 3
+      }
+    ]
+  },
+  "top20_unresolved_human": [
+    {
+      "count": 2,
+      "display": "Marie-Claire Lefébure",
+      "artist": "Marie-Claire Lefébure",
+      "artist_ko": null
+    },
+    {
+      "count": 1,
+      "display": "Vitaly Dobrovolsky",
+      "artist": "Vitaly Dobrovolsky",
+      "artist_ko": null
+    },
+    {
+      "count": 1,
+      "display": "Thomas Gatzemeier",
+      "artist": "Thomas Gatzemeier",
+      "artist_ko": null
+    },
+    {
+      "count": 1,
+      "display": "Ignace Graba",
+      "artist": "Ignace Graba",
+      "artist_ko": null
+    },
+    {
+      "count": 1,
+      "display": "Tomasz Steifer",
+      "artist": "Tomasz Steifer",
+      "artist_ko": null
+    },
+    {
+      "count": 1,
+      "display": "Saotome Ietada",
+      "artist": "Saotome Ietada",
+      "artist_ko": null
+    },
+    {
+      "count": 1,
+      "display": "C. Liger",
+      "artist": "C. Liger",
+      "artist_ko": null
+    },
+    {
+      "count": 1,
+      "display": "Sabatino de Angelis",
+      "artist": "Sabatino de Angelis",
+      "artist_ko": null
+    },
+    {
+      "count": 1,
+      "display": "Sarah Furman Warner Williams",
+      "artist": "Sarah Furman Warner Williams",
+      "artist_ko": null
+    },
+    {
+      "count": 1,
+      "display": "David II Pfau",
+      "artist": "David II Pfau",
+      "artist_ko": null
+    },
+    {
+      "count": 1,
+      "display": "Mary Wright",
+      "artist": "Mary Wright",
+      "artist_ko": null
+    },
+    {
+      "count": 1,
+      "display": "Johann Erhard Heiglen",
+      "artist": "Johann Erhard Heiglen",
+      "artist_ko": null
+    },
+    {
+      "count": 1,
+      "display": "Heinrich Heid von Winterthur",
+      "artist": "Heinrich Heid von Winterthur",
+      "artist_ko": null
+    },
+    {
+      "count": 1,
+      "display": "Johann Michael Bauer",
+      "artist": "Johann Michael Bauer",
+      "artist_ko": null
+    },
+    {
+      "count": 1,
+      "display": "John Targee",
+      "artist": "John Targee",
+      "artist_ko": null
+    },
+    {
+      "count": 1,
+      "display": "Joseph Deutschmann",
+      "artist": "Joseph Deutschmann",
+      "artist_ko": null
+    },
+    {
+      "count": 1,
+      "display": "Peter Peck",
+      "artist": "Peter Peck",
+      "artist_ko": null
+    },
+    {
+      "count": 1,
+      "display": "Julia Ann Fitch",
+      "artist": "Julia Ann Fitch",
+      "artist_ko": null
+    },
+    {
+      "count": 1,
+      "display": "이영일",
+      "artist": "이영일",
+      "artist_ko": "이영일"
+    }
+  ]
+}

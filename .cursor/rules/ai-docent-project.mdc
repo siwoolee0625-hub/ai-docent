@@ -1,0 +1,116 @@
+---
+description: AI Docent project rules
+alwaysApply: true
+---
+
+# AI Docent Project Rules
+
+You are helping me build AI Docent.
+
+## Feature freeze
+The NORMAL app is feature-frozen as of 2026-09-21.
+Native artwork/exhibition sharing was the last planned product feature.
+
+Do **not** add or propose new product features unless the user explicitly asks.
+
+Allowed after this point:
+
+- bugs
+- performance
+- accessibility
+- security/privacy
+- store-review requirements
+- packaging/release
+
+See `docs/feature-freeze.md`.
+
+## Stack
+- Next.js App Router
+- TypeScript
+- Tailwind CSS
+- Supabase PostgreSQL
+- Supabase Auth
+- OpenAI API via server-side Next.js Route Handlers
+
+## Product scope
+The shipped product includes artwork browsing/search, artwork detail, AI docent chat, authentication, saves, collections, recommendations, scan, exhibitions, taste, visits, and native sharing of public artwork/exhibition pages.
+
+Do not add:
+
+- social feed, public profiles, comments, or follow
+- maps
+- voice
+- payments
+- public sharing of personal artworks
+
+## Engineering Rules
+- Use TypeScript strictly.
+- Use Next.js App Router.
+- Keep the architecture simple for an MVP.
+- Prefer reusable components.
+- Do not silently change the database schema.
+- Tell me before making schema changes.
+- Do not create fake APIs or fake integrations.
+- Never expose OPENAI_API_KEY.
+- Never expose Supabase service-role keys.
+- OpenAI calls must happen server-side only.
+- Use Supabase RLS for user-owned data.
+- Run lint and type checking after meaningful changes.
+- Fix errors before moving on.
+
+## AI Accuracy
+Use artworks and artwork_sources as factual grounding.
+
+Do not treat mood, palette, themes, or recommendation tags as verified facts about artist intention.
+
+If evidence is insufficient:
+- say so clearly
+- distinguish fact from interpretation
+- never invent dates, quotations, artist intentions, historical events, provenance, or symbolism
+
+## UX Trust
+On first visit, show:
+
+"AI도 가끔 작품을 잘못 이해할 수 있어요. 신뢰할 수 있는 작품 자료를 바탕으로 설명하지만, 일부 답변에는 오류나 해석의 차이가 있을 수 있습니다. 사실 정보가 궁금하다면 출처를 함께 확인해 주세요."
+
+Requirements:
+- user can dismiss it
+- do not show repeatedly after acknowledgement
+- near AI docent always show:
+  "AI 답변에는 오류가 있을 수 있습니다 · 출처 확인"
+- treat it as informational guidance, not an alarming warning
+
+## Product Principle
+Core loop:
+
+Discover artwork
+→ Understand with AI
+→ Save artwork
+→ Build taste profile
+→ Receive recommendations
+→ Discover more artwork
+
+Do not turn the service into a generic chatbot.
+Artwork imagery should remain visually central.
+
+## Onboarding
+New users see `/onboarding` once per browser after login.
+Completion key: `ai-docent-onboarding-v1-complete`
+
+Existing signed-in sessions are not redirected from `/home`.
+Do not send authenticated `/` to `/onboarding`.
+
+Development reset:
+localStorage.removeItem("ai-docent-onboarding-v1-complete")
+
+## Demo freeze
+The Wanted demo is frozen. Future changes are normal-app only unless explicitly requested for demo.
+`/demo`, `components/demo/**`, and demo-specific wrappers/routes must not change during ordinary feature work.
+When the user asks to add a feature or change UI, copy, navigation, onboarding, scan, collections, recommendations, Explore, artwork detail, taste, or exhibitions: assume NORMAL APP ONLY.
+Before editing `components/demo/`, STOP unless the user explicitly wrote: `apply this to demo too`
+Do not infer permission. Do not refactor demo just because normal components change.
+Shared presentational components used by demo (`ArtworkCard`, `ArtworkImage`, `ArtworkGrid`, `SaveButton`, …) are also normal-app-only: fork/preserve demo first, then edit.
+Allowed without that phrase only: critical security, severe production-breaking bugs, or data/API safety that does not change demo UX.
+Catalog data may stay shared. Do not create a second database.
+See `docs/demo-freeze.md`.
+See `docs/feature-freeze.md`.

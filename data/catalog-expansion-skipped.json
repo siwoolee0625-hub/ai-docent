@@ -1,0 +1,2368 @@
+{
+  "generatedAt": "2026-09-19T13:37:10.983Z",
+  "count": 590,
+  "missingArtist": 416,
+  "missingImage": 1,
+  "records": [
+    {
+      "identifier": "cleveland:144966",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:111654",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152506",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152505",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:123177",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:123249",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:111656",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:95413",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:126723",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:95392",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:118800",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152504",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:95389",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:120236",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:106960",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:120238",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:150167",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:106959",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:95396",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:95418",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:95415",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:118799",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:123046",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:123364",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:95381",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:111657",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:121643",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:101863",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:118798",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:122832",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:95377",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:97305",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:120239",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:122938",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:120237",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:120240",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:126086",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:103244",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152499",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152502",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:106962",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:156858",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152490",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:106965",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:120225",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:111647",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:106963",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:111649",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:111650",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:111648",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152495",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:126087",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152493",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:106968",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152489",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:121607",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:103359",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152501",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:111644",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152496",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:103358",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:103357",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:120222",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:111651",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152492",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:111645",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:121618",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:106964",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:111646",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:111643",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:120228",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:103356",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:97307",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152497",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:111652",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152500",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:106961",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:102611",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:120224",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:101257",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:103266",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152491",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:149032",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:102608",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:106967",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:120226",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:121632",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:101249",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:101234",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:120220",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:102609",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:120221",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152494",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:101259",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:101494",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152400",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:97306",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152402",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:111626",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152397",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:95368",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:102610",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152398",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152401",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:101243",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152399",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:111627",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:120223",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:120227",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:159744",
+      "reason": "low-information or archival title"
+    },
+    {
+      "identifier": "cleveland:111654",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:111689",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:103244",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152499",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:126086",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:111675",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:111676",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:101861",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:148391",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:148392",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:148393",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152484",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:111690",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:101854",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:150168",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152490",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152506",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152505",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:95343",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152502",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:148387",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152538",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:106962",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:122833",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:111621",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:156858",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:95400",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:103999",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:106963",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:106965",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:118823",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:120225",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:111647",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:123101",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:123177",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:147982",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152542",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152544",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:103289",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:111650",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:148390",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152481",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:95388",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152486",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:123249",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:95401",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:111648",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:111649",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:126087",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152478",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:111656",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:111651",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:111688",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:120233",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:120234",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:136225",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152501",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152531",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:111625",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:103288",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:111679",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:111681",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:111682",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:111683",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:111684",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152489",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152493",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152495",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152539",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152482",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152513",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:111687",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:120228",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:126723",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152492",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152545",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:103294",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:149144",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152517",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152537",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:134610",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:113945",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:134607",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:130497",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:135595",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:132015",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:135964",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:136668",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:132835",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:132837",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:132840",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:132841",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:149791",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:148852",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:148395",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:130361",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:144689",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:160137",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:136949",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:141484",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:135430",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:136950",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:149684",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:141200",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:145010",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:135432",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:136295",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:111789",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:139746",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:135836",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:135431",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:130496",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:139830",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:143776",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:145953",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:131672",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:149603",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:131673",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:136463",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:149413",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:136759",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:147008",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:160133",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:132908",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:130940",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:160135",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:160138",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:145426",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:147906",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:311962",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:149414",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:137121",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:135953",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:143462",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:141693",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:137125",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:138688",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:139824",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:147930",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:145964",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:147927",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:136296",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:147947",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:149415",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:136464",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:132017",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:149390",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:137217",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:134789",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:148671",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:149098",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:145907",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:143237",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:149116",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:155051",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:129859",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:147572",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:147573",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:149604",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:149616",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:90249",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:169545",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:149683",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:161268",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:374816",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:159836",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:157107",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:153664",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:160859",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:155043",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:153339",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:148853",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:148855",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:310353",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152317",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:148854",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:172781",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:155431",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:160458",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:153663",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:155627",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:160459",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:79932",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:86399",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:156160",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:159835",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:160208",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:294203",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:155097",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:157007",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:161266",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:160858",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:160860",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:155625",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:160460",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:160528",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:99450",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:159482",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:160803",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:86106",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:160490",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:86107",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:399966",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:709678",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:160880",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:98868",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:172793",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:172805",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:172814",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:98867",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:688675",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:399967",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:340506",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:172782",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:172785",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:95097",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:160202",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:160203",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:160204",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:160205",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:160206",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:134430",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:133012",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:150074",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:151543",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:135333",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:145427",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:149417",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:151529",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:136311",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:153727",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:146037",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:139454",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:114776",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:136312",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:159739",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:160300",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:136313",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:114778",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:135592",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:129862",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:136297",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:114777",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:135273",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:128459",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:151971",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:130638",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:148857",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:135593",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:125884",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:130396",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:153735",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:153736",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:153737",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:149943",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:120456",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:135594",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:125885",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:125886",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:146143",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:135180",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:136933",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152440",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:117808",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:140476",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:135181",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:135182",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:149652",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:149653",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:149654",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:151007",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:153229",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:136952",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:151340",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:145418",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:149097",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152250",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:154073",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:151078",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:146144",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:146145",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:136419",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:145420",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:153733",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:151064",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152444",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:676387",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152412",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152441",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152428",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:143879",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:132048",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152851",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:155615",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:131336",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:149661",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:149660",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:153412",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:144292",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:152852",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "cleveland:86111",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "rijks sparql Rembrandt",
+      "reason": "SPARQL HTTP 429"
+    },
+    {
+      "identifier": "rijksmuseum:NG-444",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "rijks sparql jar",
+      "reason": "SPARQL HTTP 429"
+    },
+    {
+      "identifier": "rijks sparql bronze",
+      "reason": "SPARQL HTTP 429"
+    },
+    {
+      "identifier": "mmca",
+      "reason": "KCISA_SERVICE_KEY / DATA_GO_KR_SERVICE_KEY is not set. Official MMCA collection API https://api.kcisa.kr/openapi/service/rest/meta10/get20150041 requires a registered serviceKey."
+    },
+    {
+      "identifier": "emuseum",
+      "reason": "EMUSEUM_SERVICE_KEY / DATA_GO_KR_SERVICE_KEY is not set. Official e뮤지엄 Open API requires a registered data.go.kr key. Documented testkey is demo-locked."
+    },
+    {
+      "identifier": "cha list filter",
+      "reason": "low-quality: omitted 183 designated-object list hits that were documents or not famous types"
+    },
+    {
+      "identifier": "cha:79:0000180000000:25",
+      "reason": "not a movable museum object"
+    },
+    {
+      "identifier": "cha:79:0003750000000:11",
+      "reason": "not a movable museum object"
+    },
+    {
+      "identifier": "cha:12:0010650000000:11",
+      "reason": "missing image: Korean official image not stored or unstable"
+    },
+    {
+      "identifier": "met:367843",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:395971",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:921529",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:919839",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:748346",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:84269",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:630995",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:87684",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:155930",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:204852",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "met:156376",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:670551",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:438382",
+      "reason": "HTTP 404 for https://collectionapi.metmuseum.org/public/collection/v1/objects/438382"
+    },
+    {
+      "identifier": "met:369117",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:340029",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:364581",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:483334",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:857678",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:334178",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:337792",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:360176",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:360184",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:369105",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:369108",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:369109",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:369110",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:369111",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:369112",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:369113",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:369114",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:369115",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:369116",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:369118",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:369119",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:369120",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:369122",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:844493",
+      "reason": "HTTP 404 for https://collectionapi.metmuseum.org/public/collection/v1/objects/844493"
+    },
+    {
+      "identifier": "met:489977",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:871987",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:934061",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:812918",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:283236",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:905613",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:124143",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:267069",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:494822",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:732681",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:732685",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:914912",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:484870",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:485067",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "aic:150806",
+      "reason": "low-information or archival title"
+    },
+    {
+      "identifier": "met:492889",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:489641",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:459161",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:337069",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:490000",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:353770",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:492831",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:492859",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:492737",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:492783",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:492736",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:492790",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:492735",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:492813",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:486746",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:486920",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:823912",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:842097",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:490813",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:459160",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:489991",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:459239",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:489994",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:489995",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:486428",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:495585",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:489223",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:492700",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:492782",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:492784",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:492785",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:492786",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:492787",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:492788",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:492789",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:492791",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:492792",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:492793",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:492794",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:492795",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:79978",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "aic:809",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "aic:1841",
+      "reason": "fragment with little useful visual information"
+    },
+    {
+      "identifier": "aic:845",
+      "reason": "low-information or archival title"
+    },
+    {
+      "identifier": "aic:194522",
+      "reason": "skipped type: coin"
+    },
+    {
+      "identifier": "aic:1834",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "aic:9790",
+      "reason": "skipped type: coin"
+    },
+    {
+      "identifier": "met:19247",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:12121",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:11483",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:84758",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:10127",
+      "reason": "isPublicDomain is not true"
+    },
+    {
+      "identifier": "met:662161",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "met:662163",
+      "reason": "missing artist"
+    },
+    {
+      "identifier": "aic:154235",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:21934",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:64001",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:8983",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:8991",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:10926",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:11050",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:4368",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:4371",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:4374",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:4378",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:114932",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:160144",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:17257",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:181315",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:27984",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:4796",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:6831",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:87045",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:111062",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:16496",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:19339",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:27943",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:34461",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:60812",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:80526",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:109938",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:111372",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:129849",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:17215",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:17229",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:27980",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:3697",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:44014",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:55006",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:81291",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:82411",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:84631",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:85140",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:8980",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:8987",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:95896",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:180671",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:85117",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:64916",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:120154",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:111559",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:120171",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:12030",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:183043",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:19336",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:44743",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:89043",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:142537",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:159063",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:4063",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:4289",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:44617",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:46314",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:62560",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:6932",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:7023",
+      "reason": "image failed: HTTP 403"
+    },
+    {
+      "identifier": "aic:95844",
+      "reason": "image failed: HTTP 403"
+    }
+  ]
+}

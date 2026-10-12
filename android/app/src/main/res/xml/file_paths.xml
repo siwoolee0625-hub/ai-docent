@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Camera.getPhoto writes under getExternalFilesDir(DIRECTORY_PICTURES). -->
+    <external-files-path name="camera_pictures" path="Pictures" />
+    <!-- Legacy camera temp files stay in the app cache, not shared storage. -->
+    <cache-path name="camera_cache" path="." />
+</paths>

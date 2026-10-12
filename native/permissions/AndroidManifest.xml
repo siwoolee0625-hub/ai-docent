@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Merge into the Capacitor app AndroidManifest at packaging.
+  Camera is required only for 작품 찾기 capture.
+  Photo selection uses the system picker, so this file does not declare
+  READ_MEDIA_IMAGES or broad storage access.
+  Device notification permission is not part of the current product.
+  @capacitor/local-notifications stays installed for a dormant web scheduler.
+  capacitor.config.ts excludes it from the Android project. This file still
+  removes POST_NOTIFICATIONS, boot, wake, and exact-alarm permissions if a
+  later sync merges the plugin.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission
+        android:name="android.permission.POST_NOTIFICATIONS"
+        tools:node="remove" />
+    <uses-permission
+        android:name="android.permission.RECEIVE_BOOT_COMPLETED"
+        tools:node="remove" />
+    <uses-permission
+        android:name="android.permission.WAKE_LOCK"
+        tools:node="remove" />
+    <uses-permission
+        android:name="android.permission.SCHEDULE_EXACT_ALARM"
+        tools:node="remove" />
+</manifest>

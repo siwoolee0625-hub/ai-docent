@@ -1,0 +1,179 @@
+{
+  "generatedAt": "2026-09-24T23:45:00+09:00",
+  "applied": false,
+  "strategy": "image-license-first",
+  "candidatesInvestigated": 89,
+  "accepted": 7,
+  "rejected": 82,
+  "existingRowsUpdated": 0,
+  "newArtworks": 7,
+  "koreanPost1945Accepted": 0,
+  "international2000PlusAccepted": 7,
+  "acceptedWorks": [
+    {
+      "action": "insert",
+      "title": "Kryk",
+      "artist": "Vitaly Dobrovolsky",
+      "year": "2000",
+      "country": null,
+      "medium": "Painting",
+      "museum": null,
+      "source": "Wikimedia Commons File:Kryk2000.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kryk2000.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/62/Kryk2000.jpg",
+      "http": "200 image/jpeg",
+      "reuse": "PD-self"
+    },
+    {
+      "action": "insert",
+      "title": "Le Lys Noir",
+      "artist": "Marie-Claire Lefébure",
+      "year": "2001",
+      "country": "France",
+      "medium": "Watercolor",
+      "museum": null,
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2001_-_%27Le_Lys_Noir%27_-_Marie-Claire_Lef%C3%A9bure.JPG",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/13/2001_-_%27Le_Lys_Noir%27_-_Marie-Claire_Lef%C3%A9bure.JPG",
+      "http": "200 image/jpeg",
+      "reuse": "CC BY 4.0; also GFDL"
+    },
+    {
+      "action": "insert",
+      "title": "Le Renard",
+      "artist": "Marie-Claire Lefébure",
+      "year": "2001",
+      "country": "France",
+      "medium": "Watercolor",
+      "museum": null,
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2001_-_%27Le_Renard%27_-_Marie-Claire_Lef%C3%A9bure.JPG",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/2001_-_%27Le_Renard%27_-_Marie-Claire_Lef%C3%A9bure.JPG",
+      "http": "200 image/jpeg",
+      "reuse": "CC BY 4.0; also GFDL"
+    },
+    {
+      "action": "insert",
+      "title": "Altarpiece, Onolzheim",
+      "artist": "Thomas Gatzemeier",
+      "year": "2002",
+      "country": "Germany",
+      "medium": "Oil on laminated canvas",
+      "museum": null,
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thomas_Gatzemeier_Altarbild_Onolzheim_2002_%C3%96l_auf_kaschierter_Leinwand_7,14_m_x_8,50_m.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/Thomas_Gatzemeier_Altarbild_Onolzheim_2002_%C3%96l_auf_kaschierter_Leinwand_7%2C14_m_x_8%2C50_m.jpg",
+      "http": "200 image/jpeg",
+      "reuse": "CC BY-SA 3.0 Germany"
+    },
+    {
+      "action": "insert",
+      "title": "Inferno, Canto 17",
+      "artist": "Ignace Graba",
+      "year": "2003",
+      "country": "Belgium",
+      "medium": "Painting",
+      "museum": null,
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Graba%27_schilderij_Inferno_canto_17.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Graba%27_schilderij_Inferno_canto_17.jpg",
+      "http": "200 image/jpeg",
+      "reuse": "CC BY-SA 3.0"
+    },
+    {
+      "action": "insert",
+      "title": "Derringer and Jessi James",
+      "artist": "Tomasz Steifer",
+      "year": "2004",
+      "country": "Poland",
+      "medium": "Oil",
+      "museum": null,
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Derringer_and_jj.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Derringer_and_jj.jpg",
+      "http": "200 image/jpeg",
+      "reuse": "CC BY 2.5; also CC BY-SA 3.0 and GFDL"
+    },
+    {
+      "action": "insert",
+      "title": "Ugly Gerry",
+      "artist": "Ben Doessel and James Lee",
+      "year": "2019",
+      "country": "United States",
+      "medium": "Digital typeface",
+      "museum": "Cooper Hewitt, Smithsonian Design Museum",
+      "source": "Smithsonian Open Access edanmdm:chndm_2022-2-1",
+      "sourceUrl": "https://api.si.edu/openaccess/api/v1.0/content/edanmdm:chndm_2022-2-1",
+      "imageUrl": "https://ids.si.edu/ids/download?id=CHSDM-295735_01.jpg",
+      "http": "200 image/jpeg",
+      "reuse": "CC0 on media record CHSDM-295735_01"
+    }
+  ],
+  "rejectionGroups": [
+    {
+      "reason": "Cleveland Open Access returned 0 artworks created after 1999 with an image, and 0 Korean artworks created after 1944 with an image.",
+      "count": "collection queries, not individual works"
+    },
+    {
+      "reason": "Art Institute of Chicago returned 0 public-domain artworks with date_start from 2000 through 2026.",
+      "count": "collection query"
+    },
+    {
+      "reason": "Ten Met objects dated 2000 or later were not public domain and had no primary image. Rights lines name the living artist.",
+      "count": 10
+    },
+    {
+      "reason": "Commons metadata screen failed: license was not reusable, credit was not the artist's own file, year was missing, file was a mural or street photograph, or the original was under 700 pixels wide.",
+      "count": 32
+    },
+    {
+      "reason": "Commons file passed the metadata screen and was still not inserted. The file page shows a photograph of another person's artwork, an uploader who is not the named artist, an unresolved username, conflicting years, or a third work by an artist who already has two accepted works. Five of these had an artist self-license but the image URL returned HTTP 429 text/html.",
+      "count": 40,
+      "examples": [
+        "Samuel Hallaj, Mother and Son, 2004, CC BY-SA 4.0",
+        "Quim Domene, Varkaus Avenue, 2005, CC BY 2.5",
+        "Matthias Laurenz Gräff, Jakobssegen, 2009, CC BY-SA 4.0",
+        "Lo Chan Peng, Eternity Dawn, 2021, CC BY-SA 4.0",
+        "Evelina Paukstyte, Black Narcissus, 2022, CC BY-SA 4.0"
+      ]
+    },
+    {
+      "reason": "Korean searches did not yield a post-1945 artwork whose image license covers the artwork. Na Hye-sok hits are photographs of the artist or a self-portrait dated about 1928. Gu Bon-ung search did not return his paintings. The South Korean paintings category and the 1965 Korea painting search returned no files. Cleveland Korean art after 1944 with an image is 0.",
+      "count": "search set"
+    }
+  ],
+  "catalogBefore": {
+    "total": 1197,
+    "imageBackedByInternationalPeriod": {
+      "고대": 139,
+      "중세": 59,
+      "15–17세기": 210,
+      "18세기": 137,
+      "19세기": 392,
+      "20세기": 51,
+      "21세기": 0,
+      "unclassified": 169
+    },
+    "koreanImageBackedByPeriod": {
+      "선사·고대": 0,
+      "삼국시대": 37,
+      "통일신라": 23,
+      "고려": 76,
+      "조선": 34,
+      "개항기·대한제국": 2,
+      "일제강점기": 3,
+      "근현대": 0
+    },
+    "koreanPost1945Rows": 1,
+    "koreanPost1945ImageBacked": 0
+  },
+  "catalogAfterThisSql": {
+    "21세기ImageBacked": 7,
+    "근현대ImageBacked": 0
+  },
+  "emptyPeriodFilters": {
+    "uiHidesEmptyBuckets": false,
+    "stillEmptyAfterThisSql": ["근현대"],
+    "shouldHide": false
+  }
+}

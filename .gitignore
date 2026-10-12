@@ -1,0 +1,80 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files — keep the placeholder template, never commit real values
+.env
+.env.*
+!.env.example
+
+# Android upload key, local SDK path, and signing secrets
+*.jks
+*.keystore
+keystore.properties
+local.properties
+android/local.properties
+
+# Android build outputs
+*.apk
+*.aab
+*.ap_
+*.aar
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# Local debug dumps and scratch files
+/ai-docent-debug.zip
+/camera-debug.txt
+/tmp-mmca/
+/tmp-find-logo.mjs
+/tmp-hwangso-probe-summary.json
+
+# Offline Korean translation resume cache
+/data/korean-translation-cache.json
+
+# Offline image-retrieval PoC artifacts (scripts/poc-image-retrieval only)
+# Keep: scripts/poc-image-retrieval/* source, data/.../manifest.json, data/.../REPORT.md
+/scripts/poc-image-retrieval/.venv/
+/scripts/poc-image-retrieval/__pycache__/
+/scripts/poc-image-retrieval/**/*.pyc
+/data/poc-artwork-image-retrieval/references/
+/data/poc-artwork-image-retrieval/variants/
+/data/poc-artwork-image-retrieval/*.npz
+/data/poc-artwork-image-retrieval/_candidates_raw.json
+/data/poc-artwork-image-retrieval/queries.json
+/data/poc-artwork-image-retrieval/download_log.json
+/data/poc-artwork-image-retrieval/retrieval_results.json
+/data/poc-artwork-image-retrieval/vlm_verify_results.json

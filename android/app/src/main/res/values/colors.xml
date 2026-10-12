@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="splash_background">#FFFFFF</color>
+    <!-- hsl(36 32% 96%), the app canvas behind the status bar. -->
+    <color name="app_background">#F8F6F2</color>
+</resources>

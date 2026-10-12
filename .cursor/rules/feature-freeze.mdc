@@ -1,0 +1,23 @@
+---
+description: NORMAL app is feature-frozen; bugs/perf/a11y/security/release only
+alwaysApply: true
+---
+
+# Feature freeze
+
+The NORMAL AI Docent app is feature-frozen as of 2026-09-21.
+
+Native artwork/exhibition sharing was the last planned product feature.
+
+Do **not** add or propose new product features unless the user explicitly asks for one.
+
+Allowed after this point:
+
+- bugs
+- performance
+- accessibility
+- security/privacy
+- store-review requirements
+- packaging/release
+
+The Wanted demo remains frozen separately. See `docs/demo-freeze.md` and `docs/feature-freeze.md`.

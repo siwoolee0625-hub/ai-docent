@@ -1,0 +1,280 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --canvas: 36 20% 90%;
+    --background: 36 32% 96%;
+    --foreground: 28 16% 16%;
+    --card: 36 40% 98%;
+    --card-foreground: 28 16% 16%;
+    --popover: 36 40% 98%;
+    --popover-foreground: 28 16% 16%;
+    --primary: 28 16% 16%;
+    --primary-foreground: 36 33% 96%;
+    --secondary: 34 24% 92%;
+    --secondary-foreground: 28 16% 16%;
+    --muted: 34 18% 92%;
+    --muted-foreground: 30 8% 42%;
+    --accent: 34 24% 92%;
+    --accent-foreground: 28 16% 16%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 32 14% 86%;
+    --input: 32 16% 84%;
+    --ring: 28 16% 16%;
+    /* Deep burgundy for selected navigation and small emphasis. */
+    --brand: 348 46% 30%;
+    --chart-1: 12 76% 61%;
+    --chart-2: 173 58% 39%;
+    --chart-3: 197 37% 24%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 27 87% 67%;
+    --radius: 0.15rem;
+    /* Phone-column cap. Width-only — never zoom or transform: scale the UI. */
+    --app-shell-max-width: 460px;
+  }
+  .dark {
+    --canvas: 30 10% 8%;
+    --background: 30 12% 10%;
+    --foreground: 36 20% 94%;
+    --card: 30 12% 12%;
+    --card-foreground: 36 20% 94%;
+    --popover: 30 12% 12%;
+    --popover-foreground: 36 20% 94%;
+    --primary: 36 20% 94%;
+    --primary-foreground: 30 12% 10%;
+    --secondary: 30 10% 16%;
+    --secondary-foreground: 36 20% 94%;
+    --muted: 30 10% 16%;
+    --muted-foreground: 32 8% 62%;
+    --accent: 30 10% 16%;
+    --accent-foreground: 36 20% 94%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 30 10% 20%;
+    --input: 30 10% 20%;
+    --ring: 36 20% 80%;
+    --brand: 350 32% 72%;
+    --chart-1: 220 70% 50%;
+    --chart-2: 160 60% 45%;
+    --chart-3: 30 80% 55%;
+    --chart-4: 280 65% 60%;
+    --chart-5: 340 75% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html,
+  body {
+    width: 100%;
+    max-width: 100%;
+    min-height: 100dvh;
+    overflow-x: hidden;
+  }
+
+  body {
+    @apply bg-[hsl(var(--canvas))] text-foreground;
+    font-size: 0.875rem;
+    line-height: 1.65;
+  }
+}
+
+@layer components {
+  .app-frame {
+    width: 100%;
+    max-width: 100%;
+    min-height: 100dvh;
+    overflow-x: hidden;
+    background-color: hsl(var(--canvas));
+    color: hsl(var(--foreground));
+  }
+
+  .app-shell {
+    position: relative;
+    width: 100%;
+    max-width: var(--app-shell-max-width);
+    min-height: 100dvh;
+    margin-left: auto;
+    margin-right: auto;
+    transform: none;
+    overflow-x: hidden;
+    background-color: hsl(var(--background));
+    box-shadow: 0 0 0 1px hsl(var(--border) / 0.5);
+    /*
+      One top inset. Browsers and PWAs use env(); it is 0 on a desktop window.
+      Android WebView on targetSdk 36 often reports env(safe-area-inset-top) as 0
+      while drawing under the status bar. Capacitor then sets --safe-area-inset-top.
+      max() uses whichever one is present, and does not add them together.
+      The native shell pads the WebView and sets data-native-status-bar-inset,
+      which turns this padding off so the native inset is not applied twice.
+      Left and right stay on env() only. Bottom safe area stays on the nav and sheets.
+    */
+    padding-top: max(env(safe-area-inset-top, 0px), var(--safe-area-inset-top, 0px));
+    padding-left: env(safe-area-inset-left, 0px);
+    padding-right: env(safe-area-inset-right, 0px);
+  }
+
+  html[data-native-status-bar-inset] .app-shell {
+    padding-top: 0;
+  }
+
+  .app-shell-nav {
+    padding-bottom: max(5.25rem, calc(4.1rem + env(safe-area-inset-bottom)));
+  }
+
+  .page-screen {
+    padding: 1.25rem 1.25rem 1rem;
+  }
+
+  .app-bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: max(0px, calc(50% - (var(--app-shell-max-width) / 2)));
+    z-index: 40;
+    width: min(100%, var(--app-shell-max-width));
+    max-width: 100%;
+    background-color: hsl(var(--background));
+  }
+
+  .app-sheet-panel {
+    width: 100%;
+    max-width: var(--app-shell-max-width);
+  }
+
+  .app-back-control {
+    display: inline-flex;
+    align-items: center;
+    align-self: stretch;
+    min-width: 2.75rem;
+    min-height: 2.75rem;
+  }
+}
+
+@layer components {
+  .museum-card {
+    border-radius: 0.5rem;
+    border: 1px solid hsl(var(--foreground) / 0.08);
+    background-color: hsl(var(--card));
+  }
+
+  .btn-primary {
+    display: flex;
+    min-height: 2.75rem;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    border-radius: 2px;
+    background-color: hsl(var(--foreground));
+    color: hsl(var(--background));
+    font-size: 0.875rem;
+    font-weight: 500;
+    letter-spacing: 0.01em;
+  }
+
+  .btn-secondary {
+    display: flex;
+    min-height: 2.75rem;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    border-radius: 2px;
+    border: 1px solid hsl(var(--foreground) / 0.16);
+    background-color: transparent;
+    color: hsl(var(--foreground));
+    font-size: 0.875rem;
+    font-weight: 500;
+    letter-spacing: 0.01em;
+  }
+
+  .btn-primary:disabled,
+  .btn-secondary:disabled {
+    opacity: 0.6;
+  }
+
+  .btn-ghost {
+    display: flex;
+    min-height: 2.75rem;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.875rem;
+    font-weight: 500;
+    letter-spacing: 0.01em;
+    color: hsl(var(--muted-foreground));
+    text-decoration: underline;
+    text-decoration-color: hsl(var(--border));
+    text-underline-offset: 4px;
+  }
+
+  .btn-primary:focus-visible,
+  .btn-secondary:focus-visible,
+  .btn-ghost:focus-visible {
+    outline: 2px solid hsl(var(--brand));
+    outline-offset: 2px;
+  }
+
+  .type-wordmark {
+    font-family: var(--font-serif), ui-serif, Georgia, serif;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    line-height: 1.4;
+  }
+
+  .type-page-title {
+    font-family: var(--font-sans), sans-serif;
+    font-size: 1.3125rem;
+    font-weight: 500;
+    line-height: 1.3;
+    letter-spacing: -0.011em;
+    overflow-wrap: anywhere;
+  }
+
+  .type-section-title {
+    font-family: var(--font-sans), sans-serif;
+    font-size: 1.125rem;
+    font-weight: 500;
+    line-height: 1.35;
+  }
+
+  .type-editorial-title {
+    font-family: var(--font-serif), ui-serif, Georgia, serif;
+    font-size: 1.5rem;
+    font-weight: 500;
+    line-height: 1.3;
+    letter-spacing: -0.015em;
+    overflow-wrap: anywhere;
+  }
+
+  .type-body {
+    font-size: 0.875rem;
+    line-height: 1.65;
+  }
+
+  .type-support {
+    font-size: 0.8125rem;
+    line-height: 1.6;
+  }
+
+  .type-meta {
+    font-size: 0.75rem;
+    line-height: 1.45;
+  }
+
+  .type-label {
+    font-size: 0.6875rem;
+    line-height: 1.4;
+    letter-spacing: 0.04em;
+  }
+
+  .editorial-divider {
+    border: 0;
+    border-top: 1px solid hsl(var(--foreground) / 0.08);
+  }
+}

@@ -1,0 +1,5 @@
+# Isolated offline PoC — never imported by the Next.js app.
+# Data artifacts are ignored from the repo root .gitignore.
+.venv/
+__pycache__/
+*.pyc

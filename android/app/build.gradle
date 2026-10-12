@@ -1,0 +1,122 @@
+apply plugin: 'com.android.application'
+
+def keystoreProperties = new Properties()
+def keystorePropertiesPath = System.getenv("AIDOCENT_KEYSTORE_PROPERTIES")
+def externalKeystoreProperties = new File(System.getProperty("user.home"), "aidocent-keys/keystore.properties")
+def keystorePropertiesFile = keystorePropertiesPath
+    ? file(keystorePropertiesPath)
+    : (externalKeystoreProperties.isFile() ? externalKeystoreProperties : rootProject.file("keystore.properties"))
+if (keystorePropertiesFile.exists()) {
+    keystorePropertiesFile.withInputStream { keystoreProperties.load(it) }
+}
+
+def pickReleaseValue = { String envName, String propertyName ->
+    def fromEnv = System.getenv(envName)
+    if (fromEnv != null && fromEnv.length() > 0) {
+        return fromEnv
+    }
+    def fromFile = keystoreProperties.getProperty(propertyName)
+    if (fromFile != null && fromFile.length() > 0) {
+        return fromFile
+    }
+    return null
+}
+
+def releaseStoreFile = pickReleaseValue("AIDOCENT_UPLOAD_STORE_FILE", "storeFile")
+def releaseStorePassword = pickReleaseValue("AIDOCENT_UPLOAD_STORE_PASSWORD", "storePassword")
+def releaseKeyAlias = pickReleaseValue("AIDOCENT_UPLOAD_KEY_ALIAS", "keyAlias")
+def releaseKeyPassword = pickReleaseValue("AIDOCENT_UPLOAD_KEY_PASSWORD", "keyPassword")
+def releaseSigningReady = releaseStoreFile && releaseStorePassword && releaseKeyAlias && releaseKeyPassword
+
+android {
+    namespace = "app.aidocent"
+    compileSdk = rootProject.ext.compileSdkVersion
+    defaultConfig {
+        applicationId "app.aidocent"
+        minSdkVersion rootProject.ext.minSdkVersion
+        targetSdkVersion rootProject.ext.targetSdkVersion
+        versionCode 1
+        versionName "1.0"
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+        aaptOptions {
+             // Files and dirs to omit from the packaged assets dir, modified to accommodate modern web apps.
+             // Default: https://android.googlesource.com/platform/frameworks/base/+/282e181b58cf72b6ca770dc7ca5f91f135444502/tools/aapt/AaptAssets.cpp#61
+            ignoreAssetsPattern = '!.svn:!.git:!.ds_store:!*.scc:.*:!CVS:!thumbs.db:!picasa.ini:!*~'
+        }
+    }
+    signingConfigs {
+        release {
+            if (releaseSigningReady) {
+                storeFile file(releaseStoreFile)
+                storePassword releaseStorePassword
+                keyAlias releaseKeyAlias
+                keyPassword releaseKeyPassword
+            }
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+            if (releaseSigningReady) {
+                signingConfig signingConfigs.release
+            }
+        }
+    }
+}
+
+gradle.taskGraph.whenReady { graph ->
+    def releasePackaging = graph.allTasks.any { task ->
+        def name = task.name
+        name == "bundleRelease" || name == "assembleRelease" || name == "packageRelease" || name == "packageReleaseBundle" || name == "signReleaseBundle"
+    }
+    if (!releasePackaging) {
+        return
+    }
+    if (!releaseSigningReady) {
+        throw new GradleException("Release signing is not configured. Refusing to create an unsigned release. Set AIDOCENT_UPLOAD_STORE_FILE, AIDOCENT_UPLOAD_STORE_PASSWORD, AIDOCENT_UPLOAD_KEY_ALIAS, and AIDOCENT_UPLOAD_KEY_PASSWORD, or create %USERPROFILE%\\aidocent-keys\\keystore.properties outside this repository.")
+    }
+    def store = file(releaseStoreFile).canonicalFile
+    if (!store.isFile()) {
+        throw new GradleException("Upload keystore file was not found. Refusing to create an unsigned release.")
+    }
+    if (store.name.equalsIgnoreCase("debug.keystore")) {
+        throw new GradleException("Refusing to sign a Play release with the Android debug keystore.")
+    }
+    def repoRoot = rootProject.projectDir.parentFile.canonicalFile
+    def repoPath = repoRoot.path
+    def storePath = store.path
+    def insideRepo = storePath.equalsIgnoreCase(repoPath) || storePath.toLowerCase(Locale.ROOT).startsWith(repoPath.toLowerCase(Locale.ROOT) + File.separator)
+    if (insideRepo) {
+        throw new GradleException("Upload keystore must be stored outside the project directory.")
+    }
+}
+
+repositories {
+    flatDir{
+        dirs '../capacitor-cordova-android-plugins/src/main/libs', 'libs'
+    }
+}
+
+dependencies {
+    implementation fileTree(include: ['*.jar'], dir: 'libs')
+    implementation "androidx.appcompat:appcompat:$androidxAppCompatVersion"
+    implementation "androidx.coordinatorlayout:coordinatorlayout:$androidxCoordinatorLayoutVersion"
+    implementation "androidx.core:core-splashscreen:$coreSplashScreenVersion"
+    implementation project(':capacitor-android')
+    testImplementation "junit:junit:$junitVersion"
+    androidTestImplementation "androidx.test.ext:junit:$androidxJunitVersion"
+    androidTestImplementation "androidx.test.espresso:espresso-core:$androidxEspressoCoreVersion"
+    implementation project(':capacitor-cordova-android-plugins')
+}
+
+apply from: 'capacitor.build.gradle'
+
+try {
+    def servicesJSON = file('google-services.json')
+    if (servicesJSON.text) {
+        apply plugin: 'com.google.gms.google-services'
+    }
+} catch(Exception e) {
+    logger.info("google-services.json not found, google-services plugin not applied. Push Notifications won't work")
+}

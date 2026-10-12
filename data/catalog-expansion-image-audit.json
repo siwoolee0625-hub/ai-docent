@@ -1,0 +1,4213 @@
+{
+  "generatedAt": "2026-09-19T13:37:10.985Z",
+  "valid": 537,
+  "failed": 63,
+  "missing": 0,
+  "sourceDistribution": {
+    "met": 49,
+    "rijksmuseum": 64,
+    "cleveland": 424
+  },
+  "entries": [
+    {
+      "identifier": "aic:154235",
+      "image_url": "https://www.artic.edu/iiif/2/d7df2633-3b40-f570-c906-211503a37cde/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:21934",
+      "image_url": "https://www.artic.edu/iiif/2/68452725-eba5-06e3-46d2-50c678a5d672/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:64001",
+      "image_url": "https://www.artic.edu/iiif/2/b2bc0fc2-8d17-1fcd-8cae-8626421c11ef/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:8983",
+      "image_url": "https://www.artic.edu/iiif/2/a45e5f55-d02b-ce98-8bab-3af549684f58/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:8991",
+      "image_url": "https://www.artic.edu/iiif/2/b5bc6b66-9e6e-fe57-dcec-fc49e820e904/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:10926",
+      "image_url": "https://www.artic.edu/iiif/2/c047003a-949c-a581-7c5a-2c415e8cac75/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:11050",
+      "image_url": "https://www.artic.edu/iiif/2/0c3cfa88-eaac-afd5-63eb-c74e7b4d9382/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:4368",
+      "image_url": "https://www.artic.edu/iiif/2/2920ee93-7e74-393e-c270-d58847eb9af7/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:4371",
+      "image_url": "https://www.artic.edu/iiif/2/cef4e5df-a749-090b-b897-7d5f40654685/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:4374",
+      "image_url": "https://www.artic.edu/iiif/2/1c1e5e7e-3031-5e5e-3cd6-b744dc7927d3/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:4378",
+      "image_url": "https://www.artic.edu/iiif/2/5f02bf6d-cc6d-a56f-bebb-c7c8136d43cc/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "met:36521",
+      "image_url": "https://images.metmuseum.org/CRDImages/as/web-large/DP122216.jpg",
+      "source": "met",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "met:36971",
+      "image_url": "https://images.metmuseum.org/CRDImages/as/web-large/DP122230.jpg",
+      "source": "met",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "met:55053",
+      "image_url": "https://images.metmuseum.org/CRDImages/as/web-large/DP123301.jpg",
+      "source": "met",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "met:55433",
+      "image_url": "https://images.metmuseum.org/CRDImages/as/web-large/DP130156.jpg",
+      "source": "met",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "aic:114932",
+      "image_url": "https://www.artic.edu/iiif/2/f00f93d0-ed84-aaea-d93a-b3417e97dd62/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:160144",
+      "image_url": "https://www.artic.edu/iiif/2/d661b811-c78c-ac16-b39c-442cbd8c517f/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:17257",
+      "image_url": "https://www.artic.edu/iiif/2/faf61d4e-118f-4dff-5b72-dde12b07efa2/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:181315",
+      "image_url": "https://www.artic.edu/iiif/2/f08c7b99-9439-582e-ceb1-cfa9d1c1df04/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:27984",
+      "image_url": "https://www.artic.edu/iiif/2/d0e36029-27fc-bf4e-357a-55cfbaf7bdfd/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:4796",
+      "image_url": "https://www.artic.edu/iiif/2/8641479e-c93e-f1a8-9925-19be061706da/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:6831",
+      "image_url": "https://www.artic.edu/iiif/2/da3e9da7-09ed-412c-16b0-8ceedd38571f/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:87045",
+      "image_url": "https://www.artic.edu/iiif/2/d0049e0b-bd55-020e-aa8c-b137d06ae7df/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:111062",
+      "image_url": "https://www.artic.edu/iiif/2/916405d1-1407-d90e-1be8-f8c77f26f546/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:16496",
+      "image_url": "https://www.artic.edu/iiif/2/2adb35ce-8e94-cda5-210e-b04d488bbdc8/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:19339",
+      "image_url": "https://www.artic.edu/iiif/2/ae6ac285-6887-dd76-4570-d379c786dfae/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:27943",
+      "image_url": "https://www.artic.edu/iiif/2/a4bef587-48a4-d186-813d-f297441b1ab3/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:34461",
+      "image_url": "https://www.artic.edu/iiif/2/cc5cdb81-14cf-27e9-eda8-94c08244ebaa/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:60812",
+      "image_url": "https://www.artic.edu/iiif/2/48268fc7-2eb4-ded6-1293-e91f27b66478/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:80526",
+      "image_url": "https://www.artic.edu/iiif/2/eb49ab17-f2d9-275a-ee71-e8f0016b34aa/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:109938",
+      "image_url": "https://www.artic.edu/iiif/2/564e2e3f-eb93-88a7-d265-8fea006facff/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:111372",
+      "image_url": "https://www.artic.edu/iiif/2/c89b1d65-be23-b83b-5297-9f0ac0d6a4df/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:129849",
+      "image_url": "https://www.artic.edu/iiif/2/3f732b69-0ae7-7d1e-ad53-e20b0cc2de72/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:17215",
+      "image_url": "https://www.artic.edu/iiif/2/3c238326-e414-7db6-6a87-52b891051a60/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:17229",
+      "image_url": "https://www.artic.edu/iiif/2/3b374643-5328-3e00-c02b-5ab56e5ae8f8/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:27980",
+      "image_url": "https://www.artic.edu/iiif/2/65e58fc4-4dd1-7149-b76b-94547745bece/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:3697",
+      "image_url": "https://www.artic.edu/iiif/2/749f1093-7713-4649-9eae-8fd35cef6c9e/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:44014",
+      "image_url": "https://www.artic.edu/iiif/2/f1a9dda2-96c3-9fee-5eee-de7b812521dd/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:55006",
+      "image_url": "https://www.artic.edu/iiif/2/5ea967f4-eb96-afbe-63cb-924e8d305a24/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:81291",
+      "image_url": "https://www.artic.edu/iiif/2/d7d77ed2-ded1-50b9-aeb8-07a80e82249e/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:82411",
+      "image_url": "https://www.artic.edu/iiif/2/9295f959-8a26-6c91-efb8-22d944685e21/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:84631",
+      "image_url": "https://www.artic.edu/iiif/2/acb156f6-56b5-21e2-2eac-50bc7920188a/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:85140",
+      "image_url": "https://www.artic.edu/iiif/2/ae6af039-310b-7581-b4c8-628982ebe97c/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:8980",
+      "image_url": "https://www.artic.edu/iiif/2/9694ca0c-c4c4-e48d-566f-4d248990cff4/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:8987",
+      "image_url": "https://www.artic.edu/iiif/2/c68f33ec-feb1-5277-334b-b71ac15ae394/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:95896",
+      "image_url": "https://www.artic.edu/iiif/2/0e2fa0d4-c7d3-b181-630f-722e95dbf0ec/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "met:209477",
+      "image_url": "https://images.metmuseum.org/CRDImages/es/web-large/DP-41540-001.jpg",
+      "source": "met",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "met:333879",
+      "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP818186.jpg",
+      "source": "met",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "met:333956",
+      "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP818187.jpg",
+      "source": "met",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "met:333975",
+      "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP817287.jpg",
+      "source": "met",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "met:334004",
+      "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP800139.jpg",
+      "source": "met",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "met:337067",
+      "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP811857.jpg",
+      "source": "met",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "met:378027",
+      "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP816972.jpg",
+      "source": "met",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "met:436570",
+      "image_url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP123919.jpg",
+      "source": "met",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "met:436572",
+      "image_url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-26505-001.jpg",
+      "source": "met",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "met:436574",
+      "image_url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-24083-001.jpg",
+      "source": "met",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "met:436576",
+      "image_url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-17641-001.jpg",
+      "source": "met",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "met:436577",
+      "image_url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-20335-001.jpg",
+      "source": "met",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "met:437823",
+      "image_url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-25977-001.jpg",
+      "source": "met",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "met:437824",
+      "image_url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-17398-001.jpg",
+      "source": "met",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "met:437825",
+      "image_url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-23080-001.jpg",
+      "source": "met",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "met:437870",
+      "image_url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-24467-001.jpg",
+      "source": "met",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "met:437871",
+      "image_url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP120945.jpg",
+      "source": "met",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "met:437873",
+      "image_url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP239023.jpg",
+      "source": "met",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "met:437874",
+      "image_url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP221248.jpg",
+      "source": "met",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "met:459087",
+      "image_url": "https://images.metmuseum.org/CRDImages/rl/web-large/DP347226.jpg",
+      "source": "met",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "met:459089",
+      "image_url": "https://images.metmuseum.org/CRDImages/rl/web-large/DP-24666-001.jpg",
+      "source": "met",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:E44",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/P.P.%20Rubens%20-%20Het%20Laatste%20Oordeel%20-%20E44%20-%20Cultural%20Heritage%20Agency%20of%20the%20Netherlands%20Art%20Collection.jpg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:SA 7321",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frans%20Hals%2C%20De%20magere%20compagnie.jpg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:SA 7323",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frans%20Hals%20-%20Feyntje%20van%20Steenkiste%20-%20WGA11127.jpg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:SA 7397",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zandweg%20in%20de%20duinen%20Rijksmuseum%20SK-C-562.jpeg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:SA 7492",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portret%20van%20Henricus%20Liberti%20(1628-61).%20Componist%20en%20organist%20Rijksmuseum%20SK-C-312.jpeg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:SA 7507",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Maritge%20Claesdr.%20Voogt%20(1577-1644)%20by%20Frans%20Hals%20027.jpg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:SA 8297",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacob%20Isaacksz.%20van%20Ruisdael%20-%20Landschap%20met%20waterval%20-%20Google%20Art%20Project.jpg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:SA 8298",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Landschap%20met%20watermolen%20Rijksmuseum%20SK-C-213.jpeg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:SA 8312",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Het%20dronken%20paar%20Rijksmuseum%20SK-C-232.jpeg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:SA 8314",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan%20Havicksz.%20Steen%20-%20Het%20vrolijke%20huisgezin%20-%20Google%20Art%20Project.jpg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:SA 8335",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vermeer%2C%20Johannes%20-%20Woman%20reading%20a%20letter%20-%20ca.%201662-1663.jpg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:SK-A-103",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/De%20boetvaardige%20Maria%20Magdalena%20Rijksmuseum%20SK-A-103.jpeg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:SK-A-1247",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frans%20Hals%20028.jpg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:SK-A-133",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frans%20Hals%20-%20Portret%20van%20een%20stel%20in%20een%20landschap%20-%20Google%20Art%20Project.jpg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:SK-A-135",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frans%20Hals%20002.jpg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:SK-A-1595",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Johannes%20Vermeer%20-%20'De%20liefdesbrief'%20-%20Google%20Art%20Project.jpg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:SK-A-205",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portret%20van%20Michel%20le%20Blon%20(1587-1657).%20Agent%20van%20koningin%20Christina%20van%20Zweden%2C%20goudsmid%20en%20graveur%20Rijksmuseum%20SK-A-205.jpeg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:SK-A-2336",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Workshop%20of%20Peter%20Paul%20Rubens%20004.jpg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:SK-A-2344",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Johannes%20Vermeer%20-%20Het%20melkmeisje%20-%20Google%20Art%20Project.jpg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:SK-A-2516",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/After%20Peter%20Paul%20Rubens%20008.jpg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:SK-A-2860",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Johannes%20Vermeer%20-%20Gezicht%20op%20huizen%20in%20Delft%2C%20bekend%20als%20'Het%20straatje'%20-%20Google%20Art%20Project.jpg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:SK-A-2963",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portret%20van%20Don%20Ram%C3%B3n%20Satu%C3%A9%20Rijksmuseum%20SK-A-2963.jpeg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:SK-A-3343",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Landschap%20met%20ru%C3%AFnes%20Rijksmuseum%20SK-A-3343.jpeg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:SK-A-345",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Paul%20Rubens%20-%20Cimon%20en%20Pero.jpg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:SK-A-348",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Berglandschap%20met%20waterval%20Rijksmuseum%20SK-A-348.jpeg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:SK-A-351",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gezicht%20op%20Haarlem%20uit%20het%20noordwesten%2C%20met%20de%20blekerijen%20op%20de%20voorgrond%20Rijksmuseum%20SK-A-351.jpeg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:SK-A-385",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan%20Havicksz.%20Steen%20%E2%80%93%20Het%20Sint-Nicolaasfeest%20%E2%80%93%20Google%20Art%20Project.jpg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:SK-A-390",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bakker%20Arent%20Oostwaard%20en%20zijn%20vrouw%20Catharina%20Keizerswaard%20Rijksmuseum%20SK-A-390.jpeg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:SK-A-391",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/De%20ketelschuurster%20Rijksmuseum%20SK-A-391.jpeg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:SK-A-392",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/De%20kwakzalver%20Rijksmuseum%20SK-A-392.jpeg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:SK-A-4052",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan%20Steen%20016.jpg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:SK-A-4987",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Oostzijdse%20molen%20aan%20het%20Gein%20bij%20maanlicht.jpg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:SK-A-597",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/De%20heilige%20familie%20met%20Maria%20Magdalena%20Rijksmuseum%20SK-A-597.jpeg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:SK-C-139",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Maritge%20Claesdr.%20Voogt%20(1577-1644)%20by%20Frans%20Hals%20027.jpg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:SK-C-213",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Landschap%20met%20watermolen%20Rijksmuseum%20SK-C-213.jpeg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:SK-C-232",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Het%20dronken%20paar%20Rijksmuseum%20SK-C-232.jpeg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:SK-C-251",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vermeer%2C%20Johannes%20-%20Woman%20reading%20a%20letter%20-%20ca.%201662-1663.jpg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:A 1931",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Composition%20no.%20III%20with%20red%2C%20yellow%2C%20and%20blue%20by%20Piet%20Mondrian.jpg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:SK-C-1752",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Composition%20no.%20III%20with%20red%2C%20yellow%2C%20and%20blue%20by%20Piet%20Mondrian.jpg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "met:437373",
+      "image_url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP265692.jpg",
+      "source": "met",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "met:437828",
+      "image_url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT226035.jpg",
+      "source": "met",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "met:437830",
+      "image_url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-22887-001.jpg",
+      "source": "met",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:50.583.4",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anthony-van-Dyck%20Selbstportrait.jpg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:RP-T-BR-1994-3",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/On%20the%20Lappenbrink%20in%20Winterswijk%20by%20Piet%20Mondrian.jpg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "aic:180671",
+      "image_url": "https://www.artic.edu/iiif/2/7936867b-74ab-7347-51f0-9ab14d050e9d/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:85117",
+      "image_url": "https://www.artic.edu/iiif/2/dde8619a-f3a0-d232-4632-4b140325f6ef/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "met:202957",
+      "image_url": "https://images.metmuseum.org/CRDImages/es/web-large/DT289465.jpg",
+      "source": "met",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "met:239364",
+      "image_url": "https://images.metmuseum.org/CRDImages/es/web-large/DP315666.jpg",
+      "source": "met",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "met:334895",
+      "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP819708.jpg",
+      "source": "met",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "met:334896",
+      "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP819710.jpg",
+      "source": "met",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "met:334898",
+      "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP819703.jpg",
+      "source": "met",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "met:334899",
+      "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP819711.jpg",
+      "source": "met",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "met:334901",
+      "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP819705.jpg",
+      "source": "met",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "met:337822",
+      "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP265145.jpg",
+      "source": "met",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "met:337832",
+      "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP281870.jpg",
+      "source": "met",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "met:436820",
+      "image_url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-18885-001.jpg",
+      "source": "met",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:16487",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Boerendorp%20in%20de%20avond%20Rijksmuseum%20SK-A-3307.jpeg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:s0035V1962",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bloeiende%20perzikboom%20-%20s0035V1962%20-%20Van%20Gogh%20Museum.jpg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:s0110V1962",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tuin%20met%20vlinders%20-%20s0110V1962%20-%20Van%20Gogh%20Museum.jpg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:SK-A-1892",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude%20Monet%20-%20La%20Corniche%20near%20Monaco%20-%20Google%20Art%20Project.jpg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:SK-A-2933",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bloemen%20Rijksmuseum%20SK-A-2933.jpeg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:SK-A-3262",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zelfportret%20Rijksmuseum%20SK-A-3262.jpeg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:SK-C-1740",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Boerderij%20-%20s0108V1962%20-%20Van%20Gogh%20Museum.jpg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:SK-C-1755",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Karaf%20en%20schotel%20met%20citrusvruchten%20-%20s0020V1962%20-%20Van%20Gogh%20Museum.jpg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:SK-C-1756",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kreupelhout%20-%20s0079V1962%20-%20Van%20Gogh%20Museum.jpg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:SK-C-1783",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vincent%20van%20Gogh%20-%20De%20heuvel%20van%20Montmartre%20met%20steengroeve%20-%20Google%20Art%20Project.jpg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:SK-C-1844",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Van%20Gogh%20-%20Baumst%C3%A4mme%20im%20Sonnenlicht.jpeg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:SK-C-1845",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Van%20Gogh%20-%20Weizenfeld.jpeg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "aic:64916",
+      "image_url": "https://www.artic.edu/iiif/2/fa74552f-53c3-28bd-dc81-5c2f2b8143a1/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:120154",
+      "image_url": "https://www.artic.edu/iiif/2/1cddae1c-99d5-462f-4aa6-128c0732ac11/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "cleveland:100142",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1919.655/1919.655_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:103681",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1921.631/1921.631_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:103682",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1921.631.a/1921.631.a_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:103683",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1921.631.b/1921.631.b_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:103688",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1921.634/1921.634_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:103695",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1921.639/1921.639_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:105410",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1923.54/1923.54_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:109500",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1928.153/1928.153_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:109502",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1928.155/1928.155_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:109508",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1928.160/1928.160_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:109510",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1928.162/1928.162_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:109529",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1928.171.b/1928.171.b_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:109530",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1928.172/1928.172_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:109531",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1928.173/1928.173_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:109532",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1928.173.a/1928.173.a_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:109533",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1928.173.b/1928.173.b_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:109535",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1928.175/1928.175_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:109541",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1928.179/1928.179_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:111788",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1930.313/1930.313_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:112857",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1931.450/1931.450_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:117940",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1938.9/1938.9_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:120873",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1941.594/1941.594_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:121206",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1942.1082/1942.1082_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:122443",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1942.716/1942.716_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:123585",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1944.164/1944.164_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:123616",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1944.190/1944.190_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:125978",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1948.206/1948.206_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:125989",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1948.214/1948.214_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:127950",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1950.579/1950.579_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:128067",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1950.86/1950.86_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:130084",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1952.480/1952.480_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:130126",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1952.506/1952.506_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:130130",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:130197",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1952.567/1952.567_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:130939",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1953.628/1953.628_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:132819",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1955.295/1955.295_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:133035",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1955.46/1955.46_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:134843",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1957.40/1957.40_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:134923",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1957.48/1957.48_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:135007",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1957.61/1957.61_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:135008",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1957.62/1957.62_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:135009",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1957.62.a/1957.62.a_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:135010",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1957.62.b/1957.62.b_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:135330",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1958.336/1958.336_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:136319",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1960.197/1960.197_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:136423",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1960.288/1960.288_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:136769",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1961.270/1961.270_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:137057",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1961.48/1961.48_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:137127",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1961.92/1961.92_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:137197",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1962.153/1962.153_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:137198",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1962.154/1962.154_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:137218",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1962.162/1962.162_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:137276",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1962.213/1962.213_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:137281",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1962.217/1962.217_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:137291",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1962.223/1962.223_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:138689",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1963.103/1963.103_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:139732",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1963.505/1963.505_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:139742",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1963.513/1963.513_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:139743",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1963.513.a/1963.513.a_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:139744",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1963.513.b/1963.513.b_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:139745",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1963.514/1963.514_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:140164",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1964.163/1964.163_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:140179",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1964.177/1964.177_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:140259",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1964.237/1964.237_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:140301",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1964.266/1964.266_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:140309",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1964.271/1964.271_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:140318",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1964.277/1964.277_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:140319",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1964.277.a/1964.277.a_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:140434",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1964.366/1964.366_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:141928",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1965.468/1965.468_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:142279",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1966.116/1966.116_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:142640",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1966.365/1966.365_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:144287",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1969.124/1969.124_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:144289",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1969.124.b/1969.124.b_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:144804",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1969.58/1969.58_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:144864",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1969.85/1969.85_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:144931",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1970.136/1970.136_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:145330",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1970.561/1970.561_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:145411",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1970.66/1970.66_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:145412",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1970.67/1970.67_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:145937",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1971.145/1971.145_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:147071",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1972.9/1972.9_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:147084",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1972.96/1972.96_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:147441",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1973.18/1973.18_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:147588",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1973.85/1973.85_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:147589",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1973.85.a/1973.85.a_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:147590",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1973.85.b/1973.85.b_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:147591",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1973.85.c/1973.85.c_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:148682",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1976.14/1976.14_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:148696",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1976.15/1976.15_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:149406",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1978.6/1978.6_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:149955",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1980.186/1980.186_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:150036",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1980.25/1980.25_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:150464",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1981.3/1981.3_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:151077",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1983.1/1983.1_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:151358",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1983.2/1983.2_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:151444",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1983.28/1983.28_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:151541",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1983.86/1983.86_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:152017",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1984.68/1984.68_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:152032",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1984.8/1984.8_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:152329",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1985.190/1985.190_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:153142",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1986.14/1986.14_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:153383",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1986.69/1986.69_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:153401",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1986.85/1986.85_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:153402",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1986.86/1986.86_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:153403",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1986.87/1986.87_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:153635",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1987.160/1987.160_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:153665",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1987.188/1987.188_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:154028",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1988.152/1988.152_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:154216",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1988.34/1988.34_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:154238",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1988.53/1988.53_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:154293",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1989.1/1989.1_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:154403",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1989.117/1989.117_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:154507",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1989.15/1989.15_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:154710",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1989.3/1989.3_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:154724",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1989.309/1989.309_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:154725",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1989.309.a/1989.309.a_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:154910",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1989.475/1989.475_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:155060",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1989.76/1989.76_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:155098",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1989.88/1989.88_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:155748",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1991.106/1991.106_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:155795",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1991.120/1991.120_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:155824",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1991.137/1991.137_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:155938",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1991.227/1991.227_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:156114",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1991.47/1991.47_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:156115",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1991.47.1/1991.47.1_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:156116",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1991.47.2/1991.47.2_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:156281",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1992.118/1992.118_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:156948",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1993.108/1993.108_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:157341",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1994.203/1994.203_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:159271",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1995.67/1995.67_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:159688",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1996.4/1996.4_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:159737",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1997.11/1997.11_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:160539",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1998.32/1998.32_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:160742",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1998.79/1998.79_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:160744",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1998.80/1998.80_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:161426",
+      "image_url": "https://openaccess-cdn.clevelandart.org/2000.118/2000.118_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:161427",
+      "image_url": "https://openaccess-cdn.clevelandart.org/2000.118.1/2000.118.1_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:161428",
+      "image_url": "https://openaccess-cdn.clevelandart.org/2000.118.2/2000.118.2_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:163505",
+      "image_url": "https://openaccess-cdn.clevelandart.org/2004.64/2004.64_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:164431",
+      "image_url": "https://openaccess-cdn.clevelandart.org/2005.54/2005.54_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:164633",
+      "image_url": "https://openaccess-cdn.clevelandart.org/2006.141/2006.141_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:168196",
+      "image_url": "https://openaccess-cdn.clevelandart.org/2009.83/2009.83_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:170282",
+      "image_url": "https://openaccess-cdn.clevelandart.org/2012.449/2012.449_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:171614",
+      "image_url": "https://openaccess-cdn.clevelandart.org/2014.391/2014.391_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:299303",
+      "image_url": "https://openaccess-cdn.clevelandart.org/2017.61/2017.61_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:299304",
+      "image_url": "https://openaccess-cdn.clevelandart.org/2017.62/2017.62_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:299445",
+      "image_url": "https://openaccess-cdn.clevelandart.org/2022.210/2022.210_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:318493",
+      "image_url": "https://openaccess-cdn.clevelandart.org/2018.293/2018.293_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:380089",
+      "image_url": "https://openaccess-cdn.clevelandart.org/2020.187/2020.187_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:380090",
+      "image_url": "https://openaccess-cdn.clevelandart.org/2020.188/2020.188_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:381860",
+      "image_url": "https://openaccess-cdn.clevelandart.org/2020.178.2/2020.178.2_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:388784",
+      "image_url": "https://openaccess-cdn.clevelandart.org/2020.214/2020.214_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:439542",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1950.86.a/1950.86.a_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:439545",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1950.86.b/1950.86.b_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:447103",
+      "image_url": "https://openaccess-cdn.clevelandart.org/2022.145/2022.145_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:447710",
+      "image_url": "https://openaccess-cdn.clevelandart.org/2022.236/2022.236_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:447713",
+      "image_url": "https://openaccess-cdn.clevelandart.org/2022.242/2022.242_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:447727",
+      "image_url": "https://openaccess-cdn.clevelandart.org/2022.197/2022.197_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:447759",
+      "image_url": "https://openaccess-cdn.clevelandart.org/2022.211/2022.211_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:447765",
+      "image_url": "https://openaccess-cdn.clevelandart.org/2022.195/2022.195_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:448370",
+      "image_url": "https://openaccess-cdn.clevelandart.org/2022.234/2022.234_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:519604",
+      "image_url": "https://openaccess-cdn.clevelandart.org/2022.185.3/2022.185.3_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:519605",
+      "image_url": "https://openaccess-cdn.clevelandart.org/2022.185.2/2022.185.2_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:519606",
+      "image_url": "https://openaccess-cdn.clevelandart.org/2022.185.1/2022.185.1_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:520329",
+      "image_url": "https://openaccess-cdn.clevelandart.org/2022.224/2022.224_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:695985",
+      "image_url": "https://openaccess-cdn.clevelandart.org/2025.179/2025.179_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:76524",
+      "image_url": "https://openaccess-cdn.clevelandart.org/2020.185/2020.185_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:83460",
+      "image_url": "https://openaccess-cdn.clevelandart.org/2020.178/2020.178_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:86574",
+      "image_url": "https://openaccess-cdn.clevelandart.org/2023.97/2023.97_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:94676",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1915.334.1/1915.334.1_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:95096",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1915.630/1915.630_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:95444",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1916.1186/1916.1186_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:97532",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1917.13/1917.13_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:97711",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1917.356/1917.356_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:97713",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1917.357/1917.357_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:97714",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1917.1090/1917.1090_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:98736",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1918.423/1918.423_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:98739",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1918.424/1918.424_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:98745",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1918.427/1918.427_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:98753",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1918.434/1918.434_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:98754",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1918.435/1918.435_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:98755",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1918.436/1918.436_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:98761",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1918.442/1918.442_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:98764",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1918.445/1918.445_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:98773",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1918.454/1918.454_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:98775",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1918.455.a/1918.455.a_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:98779",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1918.458/1918.458_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:98784",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1918.461/1918.461_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:98797",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1918.471/1918.471_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:98798",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1918.472/1918.472_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:98812",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1918.490/1918.490_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:98822",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1918.500/1918.500_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:98823",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1918.501/1918.501_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:98827",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1918.506/1918.506_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:111503",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1929.981/1929.981_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:125995",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1948.220/1948.220_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:126001",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1948.226/1948.226_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:134753",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1957.27/1957.27_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:140168",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1964.167/1964.167_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:142835",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1966.514/1966.514_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:149952",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1980.185/1980.185_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:151303",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1983.158/1983.158_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "aic:111559",
+      "image_url": "https://www.artic.edu/iiif/2/e54a695c-16df-cf45-9dd4-b517e8c32cc3/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "cleveland:140283",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1964.252/1964.252_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:101706",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1920.421/1920.421_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:103669",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1921.622/1921.622_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:110235",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1928.857/1928.857_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:111818",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1930.336/1930.336_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:114974",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1935.146/1935.146_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:117714",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1938.331/1938.331_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:120825",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1941.550/1941.550_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:121188",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1942.1065/1942.1065_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:121887",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1942.204/1942.204_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:123273",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1943.52.1/1943.52.1_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:123274",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1943.52.2/1943.52.2_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:123458",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1943.68/1943.68_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:123676",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1944.225/1944.225_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:123679",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1944.226/1944.226_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:123682",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1944.228/1944.228_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:123945",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1944.459/1944.459_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:124072",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1944.75/1944.75_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:124135",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1945.13/1945.13_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:124388",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1945.36/1945.36_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:124395",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1945.366/1945.366_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:124403",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1945.37/1945.37_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:124734",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1946.221/1946.221_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:125207",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1947.177/1947.177_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:125700",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1947.60/1947.60_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:125723",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1947.62/1947.62_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:125737",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1947.63/1947.63_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:126717",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1949.15/1949.15_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:128315",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1951.299/1951.299_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:128316",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1951.299.a/1951.299.a_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:128355",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1951.316/1951.316_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:129888",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1952.3/1952.3_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:130499",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1953.25/1953.25_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:133598",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1956.225/1956.225_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:136532",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1961.10/1961.10_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:137099",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1961.7/1961.7_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:137129",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1961.94/1961.94_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:138441",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1962.357/1962.357_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:138446",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1962.360.1/1962.360.1_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:138447",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1962.360.1.a/1962.360.1.a_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:138448",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1962.360.1.b/1962.360.1.b_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:138449",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1962.360.2/1962.360.2_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:138451",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1962.360.2.b/1962.360.2.b_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:140439",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1964.370/1964.370_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:141275",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1964.504/1964.504_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:141276",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1964.505/1964.505_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:141287",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1964.511/1964.511_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:141290",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1964.514/1964.514_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:141932",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1965.471/1965.471_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:142029",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1965.553/1965.553_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:142466",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1966.233/1966.233_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:142469",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1966.234/1966.234_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:142470",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1966.235/1966.235_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:142560",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1966.30/1966.30_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:144058",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1968.40/1968.40_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:146072",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1971.264/1971.264_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:146236",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1972.102/1972.102_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:146749",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1972.189/1972.189_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:147403",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1973.15/1973.15_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:147414",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1973.159/1973.159_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:148021",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1975.101/1975.101_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:150688",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1982.12/1982.12_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:151490",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1983.55/1983.55_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:151498",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1983.60/1983.60_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:152003",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1984.58/1984.58_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:152475",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1985.3/1985.3_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:153270",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1986.23/1986.23_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:154234",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1988.5/1988.5_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:157016",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1993.165/1993.165_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:159277",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1995.72/1995.72_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:159278",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1995.72.a/1995.72.a_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:159535",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1996.298/1996.298_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:160295",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1998.173/1998.173_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:162393",
+      "image_url": "https://openaccess-cdn.clevelandart.org/2002.89/2002.89_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:163448",
+      "image_url": "https://openaccess-cdn.clevelandart.org/2004.30/2004.30_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:169273",
+      "image_url": "https://openaccess-cdn.clevelandart.org/2011.152/2011.152_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:171078",
+      "image_url": "https://openaccess-cdn.clevelandart.org/2013.51/2013.51_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:172659",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1947.2028/1947.2028_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:300665",
+      "image_url": "https://openaccess-cdn.clevelandart.org/2017.208/2017.208_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:358303",
+      "image_url": "https://openaccess-cdn.clevelandart.org/2019.75/2019.75_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:540402",
+      "image_url": "https://openaccess-cdn.clevelandart.org/2004.30.d/2004.30.d_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:94657",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1915.303/1915.303_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:95046",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1915.589/1915.589_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:95116",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1915.639/1915.639_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:95291",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1916.1061/1916.1061_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:97957",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1917.601/1917.601_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:97971",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1917.611/1917.611_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:97972",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1917.611.1/1917.611.1_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:97973",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1917.611.2/1917.611.2_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:97974",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1917.611.3/1917.611.3_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:97996",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1917.626/1917.626_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:97997",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1917.627/1917.627_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:97998",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1917.627.1/1917.627.1_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:97999",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1917.627.2/1917.627.2_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:98624",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1918.327/1918.327_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:98627",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1918.328/1918.328_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:99259",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1918.823/1918.823_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "aic:120171",
+      "image_url": "https://www.artic.edu/iiif/2/1dec252a-a3bd-aa36-8085-96eba58cdf07/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:12030",
+      "image_url": "https://www.artic.edu/iiif/2/81d8f94e-96f6-5ebd-7201-1b666c55cca9/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:183043",
+      "image_url": "https://www.artic.edu/iiif/2/145df0a2-9d2c-58f6-e0b4-ac6a81d4ef58/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:19336",
+      "image_url": "https://www.artic.edu/iiif/2/a49c5ada-f461-d7d1-0f1b-468ac577a872/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:44743",
+      "image_url": "https://www.artic.edu/iiif/2/b2272f4e-1221-9321-6973-2d93d5babbf0/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:89043",
+      "image_url": "https://www.artic.edu/iiif/2/5553b728-cc59-1d08-7505-f9b3826334b8/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "cleveland:105881",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1923.97/1923.97_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:109527",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1928.171/1928.171_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:126730",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1949.158/1949.158_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:127952",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1950.581/1950.581_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:134794",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1957.360/1957.360_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:144301",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1969.130/1969.130_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:146721",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1972.166/1972.166_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:147072",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1972.9.a/1972.9.a_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:147155",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1973.105/1973.105_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:148350",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1975.65/1975.65_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:150493",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1981.53/1981.53_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:152022",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1984.70/1984.70_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:154206",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1988.249/1988.249_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:159834",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1997.146/1997.146_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:447826",
+      "image_url": "https://openaccess-cdn.clevelandart.org/2022.155/2022.155_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:447836",
+      "image_url": "https://openaccess-cdn.clevelandart.org/2022.158/2022.158_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:543693",
+      "image_url": "https://openaccess-cdn.clevelandart.org/2024.37/2024.37_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:695984",
+      "image_url": "https://openaccess-cdn.clevelandart.org/2025.178/2025.178_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:695986",
+      "image_url": "https://openaccess-cdn.clevelandart.org/2025.180/2025.180_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:93992",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1914.567/1914.567_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:121665",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1942.149/1942.149_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:128834",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1951.451/1951.451_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:139455",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1963.263/1963.263_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:154222",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1988.4/1988.4_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:154247",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1988.6/1988.6_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:156843",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1992.62/1992.62_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:156844",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1992.63/1992.63_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "aic:142537",
+      "image_url": "https://www.artic.edu/iiif/2/eff4103f-4c20-51a2-f6ee-5f2f4af9dcd1/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:159063",
+      "image_url": "https://www.artic.edu/iiif/2/2c496b98-9215-252a-7b71-8085e12b7342/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:4063",
+      "image_url": "https://www.artic.edu/iiif/2/ccb6df38-452e-7c6d-5290-d8b717a04096/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:4289",
+      "image_url": "https://www.artic.edu/iiif/2/807cc279-c7d1-1b01-e7cc-5fc13080dba2/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:44617",
+      "image_url": "https://www.artic.edu/iiif/2/3adea549-8221-9e65-9802-55b7135a7d3a/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:46314",
+      "image_url": "https://www.artic.edu/iiif/2/19d1878d-943a-d47f-c32e-2ce56f917bc2/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:62560",
+      "image_url": "https://www.artic.edu/iiif/2/e8a3533a-4138-ebb2-b69a-e0d510509912/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:6932",
+      "image_url": "https://www.artic.edu/iiif/2/d416f71a-c21f-f5b1-8946-eebc24ebe7ec/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:7023",
+      "image_url": "https://www.artic.edu/iiif/2/4a1287e2-bae0-ceaf-f04a-d19c872e62a7/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "aic:95844",
+      "image_url": "https://www.artic.edu/iiif/2/3edeb7ca-2b57-9ae2-ddaf-3ceecd69c35f/full/843,/0/default.jpg",
+      "source": "aic",
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    {
+      "identifier": "cleveland:140151",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1964.152/1964.152_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "met:357122",
+      "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP370730.jpg",
+      "source": "met",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "met:415521",
+      "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP825697.jpg",
+      "source": "met",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "met:415522",
+      "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP825702.jpg",
+      "source": "met",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "met:415523",
+      "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP825698.jpg",
+      "source": "met",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "met:415541",
+      "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP825699.jpg",
+      "source": "met",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "met:415542",
+      "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP825700.jpg",
+      "source": "met",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "met:415543",
+      "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP825701.jpg",
+      "source": "met",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "met:817163",
+      "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP883553.jpg",
+      "source": "met",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "met:817164",
+      "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP883554.jpg",
+      "source": "met",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "met:817182",
+      "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP883552.jpg",
+      "source": "met",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "met:817290",
+      "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP883551.jpg",
+      "source": "met",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:BK-2011-43",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jurriaan%20Andriessen%20-%20Behangselschildering%20met%20siervaas%20-%20BK-2011-43%20-%20Rijksmuseum.jpg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:SK-A-2161",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan%20Amos%20Comenius%20(Komensky)%20(1592-1670).%20Tsjechisch%20humanist%20en%20pedagoog.%20Als%20voorganger%20van%20de%20Moravische%20of%20Boheemse%20Broedergemeente%20verdreven%20en%20sedert%201656%20gevestigd%20te%20Amsterdam%20Rijksmuseum%20SK-A-2161.jpeg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:SK-A-2337",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/De%20voorde%20Rijksmuseum%20SK-A-2337.jpeg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:SK-A-2855",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jozef%20Isra%C3%ABls%20-%20Sientje%20Nijkerk-Servaas%20op%2090-jarige%20leeftijd%2C%201857.jpg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:SK-A-2956",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Afrikaantjes%20in%20een%20blauw%20vaasje%20Rijksmuseum%20SK-A-2956.jpeg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:SK-A-4051",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cadmus%20zaait%20drakentanden%20Rijksmuseum%20SK-A-4051.jpeg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:SK-C-374",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frans%20Hals%2C%20De%20magere%20compagnie.jpg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:154211",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1988.3/1988.3_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:156845",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1992.64/1992.64_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:106088",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1924.195/1924.195_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:108541",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1926.247/1926.247_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:108555",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1926.26/1926.26_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:109507",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1928.16/1928.16_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:111811",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1930.331/1930.331_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:115405",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1936.19/1936.19_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:120286",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1941.14/1941.14_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:122344",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1942.640/1942.640_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:122348",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1942.644/1942.644_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:122351",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1942.647/1942.647_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:123168",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1943.392/1943.392_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:124040",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1944.524/1944.524_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:124078",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1944.80/1944.80_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:124080",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1944.82/1944.82_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:124089",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1944.90/1944.90_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:125104",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1946.83/1946.83_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:125234",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1947.196/1947.196_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:125247",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1947.207/1947.207_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:125249",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1947.209/1947.209_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:125895",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1948.137/1948.137_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:126773",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1949.189/1949.189_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:127572",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1950.251/1950.251_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:128072",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1950.89/1950.89_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:128364",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1951.324/1951.324_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:128371",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1951.330/1951.330_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:128392",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1951.356/1951.356_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:130391",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1953.155/1953.155_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:130392",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1953.156/1953.156_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:131819",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1954.392/1954.392_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:134620",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1957.150/1957.150_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:135173",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1958.20/1958.20_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:135185",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1958.21/1958.21_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:135238",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1958.25/1958.25_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:135265",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1958.28/1958.28_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:135299",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1958.31/1958.31_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:135310",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1958.32/1958.32_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:135336",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1958.34/1958.34_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:135382",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1958.39/1958.39_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:135480",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1958.47/1958.47_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:135512",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1958.51/1958.51_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:135661",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1959.190/1959.190_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:136420",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1960.285/1960.285_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:136510",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1960.81/1960.81_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:136760",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1961.262/1961.262_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:137259",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1962.2/1962.2_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:138430",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1962.35/1962.35_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:140078",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1963.91/1963.91_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:141168",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1964.420/1964.420_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:141549",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1965.15/1965.15_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:143234",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1967.19/1967.19_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:143278",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1967.215/1967.215_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:143465",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1967.39/1967.39_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:143602",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1967.63/1967.63_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:145463",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1971.101/1971.101_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:145999",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1971.2/1971.2_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:146023",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1971.220/1971.220_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:147010",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1972.43/1972.43_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:147017",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1972.48/1972.48_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:148297",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1975.263/1975.263_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:148758",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1976.2/1976.2_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:149410",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1978.63/1978.63_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:150389",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1981.18/1981.18_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:151517",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1983.69/1983.69_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:152006",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1984.59/1984.59_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:155626",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1990.7/1990.7_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:160289",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1998.168/1998.168_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:160885",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1999.173/1999.173_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:163452",
+      "image_url": "https://openaccess-cdn.clevelandart.org/2004.31/2004.31_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:74228",
+      "image_url": "https://openaccess-cdn.clevelandart.org/2020.113/2020.113_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:95263",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1916.1036/1916.1036_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:95272",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1916.1044/1916.1044_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:95275",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1916.1047/1916.1047_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:10379",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rubens%20-%20RKDimages%2C%20254749.jpg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:121201",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Klokvormige%20kop%20met%20het%20portret%20van%20Lieve%20Geelvinck%2C%20AK-NM-13438-B.jpg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:AK-NM-13438",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Klokvormige%20kop%20met%20het%20portret%20van%20Lieve%20Geelvinck%2C%20AK-NM-13438-B.jpg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "rijksmuseum:RP-P-H-H-961",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rubens%20-%20RKDimages%2C%20252802.jpg?width=1280",
+      "source": "rijksmuseum",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:118159",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1939.269/1939.269_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:119697",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1940.534/1940.534_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:122166",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1942.49/1942.49_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:123021",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1943.278/1943.278_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:123490",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1943.90/1943.90_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:127573",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1950.252/1950.252_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:127746",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1950.400/1950.400_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:129386",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1952.222/1952.222_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:135323",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1958.33/1958.33_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:135371",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1958.38/1958.38_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:135485",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1958.474/1958.474_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:137331",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1962.256/1962.256_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:138369",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1962.3/1962.3_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:139816",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1963.575/1963.575_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:141937",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1965.476/1965.476_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:142298",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1966.13/1966.13_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:142311",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1966.14/1966.14_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:143195",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1967.16/1967.16_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:144588",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1969.23/1969.23_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:145408",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1970.63/1970.63_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:146752",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1972.19/1972.19_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    },
+    {
+      "identifier": "cleveland:147523",
+      "image_url": "https://openaccess-cdn.clevelandart.org/1973.33/1973.33_web.jpg",
+      "source": "cleveland",
+      "status": "valid",
+      "detail": "HTTP 200"
+    }
+  ]
+}

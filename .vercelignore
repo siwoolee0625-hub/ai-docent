@@ -1,0 +1,18 @@
+# Keep Vercel deploys free of offline PoC binaries / Python env.
+# Source scripts + REPORT.md / manifest.json may still be present but are unused by the app.
+scripts/poc-image-retrieval/.venv
+scripts/poc-image-retrieval/__pycache__
+data/poc-artwork-image-retrieval/references
+data/poc-artwork-image-retrieval/variants
+data/poc-artwork-image-retrieval/*.npz
+data/poc-artwork-image-retrieval/queries.json
+data/poc-artwork-image-retrieval/download_log.json
+data/poc-artwork-image-retrieval/retrieval_results.json
+data/poc-artwork-image-retrieval/vlm_verify_results.json
+data/poc-artwork-image-retrieval/_candidates_raw.json
+.next
+node_modules
+android
+ai-docent-debug.zip
+camera-debug.txt
+scripts/poc-image-retrieval/.venv

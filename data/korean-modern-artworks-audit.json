@@ -1,0 +1,81 @@
+{
+  "generatedAt": "2026-09-24T22:58:00+09:00",
+  "applied": false,
+  "candidatesInvestigated": 28,
+  "rejected": 25,
+  "existingRowsUpdated": 0,
+  "newArtworks": 3,
+  "byPeriod": {
+    "개항기·대한제국": 0,
+    "일제강점기": 3,
+    "근현대": 0
+  },
+  "bySource": {
+    "commons-gongu": 2,
+    "cleveland-cc0": 1
+  },
+  "inventoryBefore": {
+    "koreanImageBacked": 96,
+    "개항기·대한제국": 0,
+    "일제강점기": 0,
+    "근현대": 0
+  },
+  "inventoryAfterBothSqlFiles": {
+    "koreanImageBacked": 104,
+    "개항기·대한제국": 0,
+    "일제강점기Domestic": 2,
+    "일제강점기OverseasHolding": 1,
+    "근현대": 0
+  },
+  "accepted": [
+    {
+      "action": "insert",
+      "title": "Seongjaesugan",
+      "titleKo": null,
+      "artist": "An Jung-sik",
+      "artistKo": "안중식",
+      "year": "1911",
+      "period": "일제강점기",
+      "museum": null,
+      "imageSource": "Wikimedia Commons, credited to gongu.copyright.or.kr",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7f/An_Jung-sik_Seongjaesugan_%281911%29.jpg",
+      "http": "200 image/jpeg",
+      "reuse": "Public domain. Commons CC-PD-Mark; author died more than 70 years ago."
+    },
+    {
+      "action": "insert",
+      "title": "Cheonboguyeo",
+      "titleKo": null,
+      "artist": "An Jung-sik",
+      "artistKo": "안중식",
+      "year": "1914",
+      "period": "일제강점기",
+      "museum": null,
+      "imageSource": "Wikimedia Commons, credited to gongu.copyright.or.kr",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/06/An_Jung-sik_Cheonboguyeo.jpg",
+      "http": "200 image/jpeg",
+      "reuse": "Public domain. Commons CC-PD-Mark; author died more than 70 years ago."
+    },
+    {
+      "action": "insert",
+      "title": "Portrait of a Government Official",
+      "titleKo": null,
+      "artist": "Chae Yongshin",
+      "artistKo": null,
+      "year": "1921",
+      "period": "일제강점기",
+      "museum": "The Cleveland Museum of Art",
+      "imageSource": "Cleveland Museum of Art Open Access",
+      "imageUrl": "https://openaccess-cdn.clevelandart.org/2020.259/2020.259_web.jpg",
+      "http": "200 image/jpeg",
+      "reuse": "CC0",
+      "discoveryLocation": "해외. The holding museum is overseas, so 국내 browse does not list it."
+    }
+  ],
+  "rejectedReasons": [
+    "Existing copyrighted catalog rows were not given images.",
+    "MMCA collection images were not copied.",
+    "News-site and visitor photographs were not used.",
+    "Commons files whose image URL returned HTTP 429 were not inserted."
+  ]
+}

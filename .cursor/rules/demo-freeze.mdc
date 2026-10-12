@@ -1,0 +1,82 @@
+---
+description: Wanted demo is frozen; future UI/product updates go to the normal app only
+alwaysApply: true
+---
+
+# Demo freeze
+
+**The Wanted demo is frozen. Future changes are normal-app only unless explicitly requested for demo.**
+
+## DEFAULT
+
+ALL future UI/product/feature updates apply to the NORMAL authenticated app only.
+
+When the user asks to:
+
+- add a feature
+- change UI
+- change copy
+- change navigation
+- change onboarding
+- change scan behavior
+- change collections
+- change recommendations
+- change Explore
+- change artwork detail
+- change taste/exhibitions
+
+assume **NORMAL APP ONLY**.
+
+Do NOT modify `/demo`, `components/demo/**`, or demo-specific wrappers/routes during ordinary feature work.
+Do not refactor demo just because normal components change.
+
+Only update demo when the user explicitly writes:
+
+`apply this to demo too`
+
+Do not infer permission.
+
+Before editing any file under `components/demo/`: **STOP** and require that exact wording.
+
+`/demo` is the frozen Wanted submission URL. Keep it.
+
+2026-09-20 was the last allowed demo update (Explore catalog coverage + exact dedupe).
+
+## Only allowed without explicit permission
+
+- critical security fixes
+- severe production-breaking bug fixes
+- shared data/API safety fixes that do not alter demo UX
+
+## Shared presentational UI
+
+If modifying a shared presentational component used by demo (`ArtworkCard`, `ArtworkImage`, `ArtworkGrid`, `SaveButton`, shared layout/navigation helpers):
+
+- create/use a normal-only version, OR
+- branch normal behavior cleanly
+
+Do NOT let a shared component change alter frozen demo UX accidentally.
+
+Before editing a shared file demo still imports:
+
+1. Copy the current implementation into `components/demo/ui/` if a freeze copy does not exist
+2. Point demo screens at that frozen copy
+3. Then edit the original under `components/` for the normal app
+
+## Do not change unless explicitly requested
+
+- demo entry (`/demo`)
+- demo onboarding
+- demo nav
+- demo localStorage behavior
+- demo save behavior
+- demo filter UI
+- demo screen composition
+
+## Data
+
+Catalog/database data may stay shared. New artwork rows and factual corrections may appear in demo. Do NOT create a second database.
+
+Freeze applies to UX, UI, feature behavior, navigation, and screen structure.
+
+See `docs/demo-freeze.md`.
